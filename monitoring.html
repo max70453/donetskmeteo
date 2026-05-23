@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Мониторинг окружающей среды — ФГБУ "УГМС по ДНР"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="mailto:donetskmeteo@dnr.mecom.ru" class="top-link">✉ donetskmeteo@dnr.mecom.ru</a>
+            <a href="tel:+79494858924" class="top-link">📞 +7 (949) 485-89-24</a>
+            <a href="login.html" class="top-link top-link--right">🔐 Вход</a>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo-area" style="text-decoration:none;color:inherit">
+                <div class="logo-icon">🌤</div>
+                <div class="logo-text">
+                    <span class="logo-title">ФГБУ "УГМС по ДНР"</span>
+                    <span class="logo-sub">Управление по гидрометеорологии и мониторингу окружающей среды</span>
+                </div>
+            </a>
+            <button class="toggle-theme" id="themeToggle" aria-label="Переключить тему">🌙</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+        <ul class="nav-list">
+            <li class="nav-item dropdown">
+                <a href="about.html" class="nav-link">Об учреждении</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#info">Общая информация</a></li>
+                    <li><a href="about.html#structure">Структура учреждения</a></li>
+                    <li><a href="about.html#history">История учреждения</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                    <li><a href="about.html#hydrology-dept">Отдел гидрологии</a></li>
+                    <li><a href="about.html#environment">ЦМЗОС</a></li>
+                    <li><a href="about.html#mariupol">Мариупольская ГМО</a></li>
+                    <li><a href="about.html#appeals">Работа с обращениями граждан</a></li>
+                    <li><a href="about.html#sout">Специальная оценка условий труда</a></li>
+                    <li><a href="about.html#vacancies">Вакансии</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="alerts.html" class="nav-link">Предупреждения</a>
+                <ul class="dropdown-menu">
+                    <li><a href="alerts.html#storm">Штормовые предупреждения об ОЯ</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                    <li><a href="alerts.html#criteria">Критерии ОЯ и НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="weather.html" class="nav-link">Погода</a>
+                <ul class="dropdown-menu">
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="weather.html#forecast-3">Прогноз на 1-3 сутки</a></li>
+                    <li><a href="weather.html#storm-warnings">Штормпредупреждения об ОЯ</a></li>
+                    <li><a href="weather.html#monthly">Месячные обзоры погоды</a></li>
+                    <li><a href="weather.html#probabilistic">Вероятностный прогноз</a></li>
+                    <li><a href="weather.html#climate-norms">Климатические нормы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="hydrology.html" class="nav-link">Гидрология</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hydrology.html#storm">Штормовые предупреждения</a></li>
+                    <li><a href="hydrology.html#flood-2026">Весеннее половодье 2026</a></li>
+                    <li><a href="hydrology.html#monthly-review">Обзор за месяц</a></li>
+                    <li><a href="hydrology.html#flood-rf">Справка о половодье РФ</a></li>
+                    <li><a href="hydrology.html#dangerous">Неблагоприятные и опасные явления</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="monitoring.html" class="nav-link">Мониторинг</a>
+                <ul class="dropdown-menu">
+                    <li><a href="monitoring.html#air">Мониторинг загрязнения воздуха</a></li>
+                    <li><a href="monitoring.html#reviews">Обзоры загрязнения воздуха</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="anti-corruption.html" class="nav-link">Противодействие коррупции</a>
+                <ul class="dropdown-menu">
+                    <li><a href="anti-corruption.html#normative">Нормативные акты</a></li>
+                    <li><a href="anti-corruption.html#expertise">Антикоррупционная экспертиза</a></li>
+                    <li><a href="anti-corruption.html#forms">Формы документов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="services.html" class="nav-link">Услуги</a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html#prices">Сборник цен</a></li>
+                    <li><a href="services.html#samples">Образцы запросов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-layout">
+        <div class="content">
+            <nav class="breadcrumbs">
+                <a href="/">Главная</a> / <span>Мониторинг</span>
+            </nav>
+
+            <section class="hero" style="background:linear-gradient(135deg,#7c3aed,#a78bfa,#06b6d4);padding:40px 36px;text-align:center">
+                <h1 style="font-size:1.5rem;font-weight:700;margin-bottom:12px">🌿 Мониторинг окружающей среды</h1>
+                <p style="font-size:.95rem;opacity:.9;max-width:640px;margin:0 auto;line-height:1.6">Систематические наблюдения за уровнем загрязнения атмосферного воздуха, поверхностных вод и почв на территории Донецкой Народной Республики</p>
+            </section>
+
+            <section class="page-card" id="air">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">💨 Мониторинг загрязнения атмосферного воздуха</h2>
+                <p class="page-text">ЦМЗОС ФГБУ "УГМС по ДНР" осуществляет регулярные наблюдения за уровнем загрязнения атмосферного воздуха на стационарных постах в г. Донецк.</p>
+                <p class="page-text">Наблюдения проводятся по следующим примесям:</p>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:12px">
+                    <div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:12px 14px;font-size:.84rem">🌫 Взвешенные вещества (пыль)</div>
+                    <div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:12px 14px;font-size:.84rem">🧪 Диоксид серы (SO₂)</div>
+                    <div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:12px 14px;font-size:.84rem">💨 Оксид углерода (CO)</div>
+                    <div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:12px 14px;font-size:.84rem">🧪 Диоксид азота (NO₂)</div>
+                    <div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:12px 14px;font-size:.84rem">🧪 Оксид азота (NO)</div>
+                    <div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:12px 14px;font-size:.84rem">🧪 Сероводород (H₂S)</div>
+                    <div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:12px 14px;font-size:.84rem">🧪 Фенол</div>
+                    <div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:12px 14px;font-size:.84rem">🧪 Формальдегид</div>
+                </div>
+                <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--radius-sm);padding:14px 18px;margin-top:16px;display:flex;align-items:center;gap:12px" class="dark-shim">
+                    <span style="font-size:1.1rem">✅</span>
+                    <div>
+                        <div style="font-weight:600;color:#166534;font-size:.85rem">Данные мониторинга обновляются еженедельно</div>
+                        <div style="font-size:.78rem;color:#166534;opacity:.75">По состоянию на 22 мая 2026 г. — уровень загрязнения в пределах нормы</div>
+                    </div>
+                </div>
+            </section>
+
+            <section style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                <section class="page-card">
+                    <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">🌊 Мониторинг поверхностных вод</h2>
+                    <p class="page-text">Систематические наблюдения за качеством поверхностных вод на реках и водоёмах ДНР.</p>
+                    <ul class="page-list" style="margin-top:8px">
+                        <li>р. Северский Донец — 5 створов</li>
+                        <li>р. Кальмиус — 3 створа</li>
+                        <li>р. Крынка — 2 створа</li>
+                        <li>р. Волчья — 2 створа</li>
+                    </ul>
+                </section>
+
+                <section class="page-card">
+                    <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">🌍 Мониторинг загрязнения почв</h2>
+                    <p class="page-text">Наблюдения за уровнем загрязнения почв на территории ДНР проводятся на стационарных площадках.</p>
+                    <ul class="page-list" style="margin-top:8px">
+                        <li>Селитебные зоны — 12 площадок</li>
+                        <li>Промышленные зоны — 8 площадок</li>
+                        <li>Рекреационные зоны — 5 площадок</li>
+                    </ul>
+                </section>
+            </section>
+
+            <section class="page-card" id="reviews">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">📋 Обзоры загрязнения атмосферного воздуха</h2>
+                <p class="page-text">Ежемесячные и ежегодные обзоры состояния загрязнения атмосферного воздуха на территории ДНР.</p>
+                <ul class="page-list" style="margin-top:10px">
+                    <li>Апрель 2026 — средний уровень загрязнения: <strong>низкий</strong></li>
+                    <li>Март 2026 — средний уровень загрязнения: <strong>низкий</strong></li>
+                    <li>Февраль 2026 — средний уровень загрязнения: <strong>низкий</strong></li>
+                    <li>2025 год — среднегодовой уровень загрязнения: <strong>низкий</strong></li>
+                </ul>
+                <p style="margin-top:10px;font-size:.82rem;color:var(--text-muted)">Подробные обзоры готовятся к публикации.</p>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-card" style="background:linear-gradient(135deg,#7c3aed,#a78bfa);color:#fff;border:none">
+                <h3 class="sidebar-title" style="color:#fff">🌿 Состояние окружающей среды</h3>
+                <div style="display:flex;flex-direction:column;gap:8px;margin-top:4px">
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> Атмосферный воздух: <strong>норма</strong></div>
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> Поверхностные воды: <strong>норма</strong></div>
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> Почвы: <strong>норма</strong></div>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🏭 Посты наблюдения</h3>
+                <ul class="sidebar-links" style="gap:4px">
+                    <li style="display:flex;justify-content:space-between;font-size:.82rem"><span>Стационарные посты</span><span style="color:var(--text-muted);font-weight:600">6</span></li>
+                    <li style="display:justify;font-size:.82rem;color:var(--text-muted)">Гидрохимические створы: <strong>12</strong></li>
+                    <li style="display:justify;font-size:.82rem;color:var(--text-muted)">Почвенные площадки: <strong>25</strong></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📞 Контакты</h3>
+                <ul class="sidebar-links" style="gap:4px">
+                    <li style="display:flex;gap:8px;align-items:center;font-size:.82rem"><span>📞</span> <a href="tel:+79494858924">+7 (949) 485-89-24</a></li>
+                    <li style="display:flex;gap:8px;align-items:flex-start;font-size:.82rem"><span>📧</span> <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🔗 Полезные ссылки</h3>
+                <ul class="sidebar-links">
+                    <li><a href="https://www.mnr.gov.ru/" target="_blank">Минприроды России</a></li>
+                    <li><a href="https://www.meteorf.gov.ru/" target="_blank">Росгидромет</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ФГБУ "УГМС по ДНР"</h4>
+                <p>Федеральное государственное бюджетное учреждение «Управление по гидрометеорологии и мониторингу окружающей среды по Донецкой Народной Республике».</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>✉ <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></p>
+                <p>📞 <a href="tel:+79494858924">+7 (949) 485-89-24</a></p>
+                <p>📍 283086, ДНР, г. Донецк, ул. Первомайская, 28а</p>
+                <p><a href="contacts.html" class="footer-map-link">Показать на карте</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">Об учреждении</a></li>
+                    <li><a href="weather.html">Погода</a></li>
+                    <li><a href="hydrology.html">Гидрология</a></li>
+                    <li><a href="monitoring.html">Мониторинг</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ФГБУ "УГМС по ДНР" — 2025–2026</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

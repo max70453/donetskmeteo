@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Контакты — ФГБУ "УГМС по ДНР"</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="mailto:donetskmeteo@dnr.mecom.ru" class="top-link">✉ donetskmeteo@dnr.mecom.ru</a>
+            <a href="tel:+79494858924" class="top-link">📞 +7 (949) 485-89-24</a>
+            <a href="login.html" class="top-link top-link--right">🔐 Вход</a>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo-area" style="text-decoration:none;color:inherit">
+                <div class="logo-icon">🌤</div>
+                <div class="logo-text">
+                    <span class="logo-title">ФГБУ "УГМС по ДНР"</span>
+                    <span class="logo-sub">Управление по гидрометеорологии и мониторингу окружающей среды</span>
+                </div>
+            </a>
+            <button class="toggle-theme" id="themeToggle" aria-label="Переключить тему">🌙</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+        <ul class="nav-list">
+            <li class="nav-item dropdown">
+                <a href="about.html" class="nav-link">Об учреждении</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#info">Общая информация</a></li>
+                    <li><a href="about.html#structure">Структура учреждения</a></li>
+                    <li><a href="about.html#history">История учреждения</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                    <li><a href="about.html#hydrology-dept">Отдел гидрологии</a></li>
+                    <li><a href="about.html#environment">ЦМЗОС</a></li>
+                    <li><a href="about.html#mariupol">Мариупольская ГМО</a></li>
+                    <li><a href="about.html#appeals">Работа с обращениями граждан</a></li>
+                    <li><a href="about.html#sout">Специальная оценка условий труда</a></li>
+                    <li><a href="about.html#vacancies">Вакансии</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="alerts.html" class="nav-link">Предупреждения</a>
+                <ul class="dropdown-menu">
+                    <li><a href="alerts.html#storm">Штормовые предупреждения об ОЯ</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                    <li><a href="alerts.html#criteria">Критерии ОЯ и НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="weather.html" class="nav-link">Погода</a>
+                <ul class="dropdown-menu">
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="weather.html#forecast-3">Прогноз на 1-3 сутки</a></li>
+                    <li><a href="weather.html#storm-warnings">Штормпредупреждения об ОЯ</a></li>
+                    <li><a href="weather.html#monthly">Месячные обзоры погоды</a></li>
+                    <li><a href="weather.html#probabilistic">Вероятностный прогноз</a></li>
+                    <li><a href="weather.html#climate-norms">Климатические нормы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="hydrology.html" class="nav-link">Гидрология</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hydrology.html#storm">Штормовые предупреждения</a></li>
+                    <li><a href="hydrology.html#flood-2026">Весеннее половодье 2026</a></li>
+                    <li><a href="hydrology.html#monthly-review">Обзор за месяц</a></li>
+                    <li><a href="hydrology.html#flood-rf">Справка о половодье РФ</a></li>
+                    <li><a href="hydrology.html#dangerous">Неблагоприятные и опасные явления</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="monitoring.html" class="nav-link">Мониторинг</a>
+                <ul class="dropdown-menu">
+                    <li><a href="monitoring.html#air">Мониторинг загрязнения воздуха</a></li>
+                    <li><a href="monitoring.html#reviews">Обзоры загрязнения воздуха</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="anti-corruption.html" class="nav-link">Противодействие коррупции</a>
+                <ul class="dropdown-menu">
+                    <li><a href="anti-corruption.html#normative">Нормативные акты</a></li>
+                    <li><a href="anti-corruption.html#expertise">Антикоррупционная экспертиза</a></li>
+                    <li><a href="anti-corruption.html#forms">Формы документов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="services.html" class="nav-link">Услуги</a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html#prices">Сборник цен</a></li>
+                    <li><a href="services.html#samples">Образцы запросов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-layout">
+        <div class="content">
+            <nav class="breadcrumbs">
+                <a href="/">Главная</a> / <span>Контакты</span>
+            </nav>
+
+            <section class="page-card">
+                <h1 class="page-title">📞 Контакты</h1>
+                <div class="contacts-grid">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div>
+                            <h3>Электронная почта</h3>
+                            <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📞</div>
+                        <div>
+                            <h3>Телефон</h3>
+                            <a href="tel:+79494858924">+7 (949) 485-89-24</a>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">📍</div>
+                        <div>
+                            <h3>Адрес</h3>
+                            <p>283086, Донецкая Народная Республика<br>г. Донецк, ул. Первомайская, 28а</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🕒</div>
+                        <div>
+                            <h3>Режим работы</h3>
+                            <p>Пн–Пт: 9:00 – 18:00<br>Сб–Вс: выходной</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-card">
+                <h2 class="page-title page-title--sm">📍 На карте</h2>
+                <div id="contactsMap" style="height:300px;border-radius:var(--radius-sm);overflow:hidden"></div>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🔗 Полезные ссылки</h3>
+                <ul class="sidebar-links">
+                    <li><a href="https://www.meteorf.gov.ru/" target="_blank">Росгидромет</a></li>
+                    <li><a href="https://meteoinfo.ru/" target="_blank">Гидрометцентр России</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ФГБУ "УГМС по ДНР"</h4>
+                <p>Федеральное государственное бюджетное учреждение «Управление по гидрометеорологии и мониторингу окружающей среды по Донецкой Народной Республике».</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>✉ <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></p>
+                <p>📞 <a href="tel:+79494858924">+7 (949) 485-89-24</a></p>
+                <p>📍 283086, ДНР, г. Донецк, ул. Первомайская, 28а</p>
+                <p><a href="contacts.html" class="footer-map-link">Показать на карте</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">Об учреждении</a></li>
+                    <li><a href="weather.html">Погода</a></li>
+                    <li><a href="hydrology.html">Гидрология</a></li>
+                    <li><a href="monitoring.html">Мониторинг</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ФГБУ "УГМС по ДНР" — 2025–2026</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var el = document.getElementById('contactsMap');
+            if (!el) return;
+            var map = L.map('contactsMap', {
+                zoomControl: false
+            }).setView([48.0159, 37.8028], 14);
+            L.control.zoom({
+                zoomInText: '+',
+                zoomOutText: '-',
+                zoomInTitle: 'Приблизить',
+                zoomOutTitle: 'Отдалить'
+            }).addTo(map);
+            L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
+                maxZoom: 18,
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>, <a href="https://carto.com/">CARTO</a>'
+            }).addTo(map);
+
+            var marker = L.marker([48.0159, 37.8028]).addTo(map);
+            marker.bindPopup('<b>ФГБУ "УГМС по ДНР"</b><br>ул. Первомайская, 28а, Донецк');
+            marker.bindTooltip('ФГБУ "УГМС по ДНР"', { permanent: true, direction: 'top', offset: [0, -8], className: 'map-label' });
+            setTimeout(function() { map.invalidateSize(); }, 100);
+            setTimeout(function() { map.invalidateSize(); }, 500);
+            map.whenReady(function() { map.invalidateSize(); });
+        });
+    </script>
+    <script src="js/app.js"></script>
+</body>
+</html>

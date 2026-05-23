@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Гидрология — ФГБУ "УГМС по ДНР"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="mailto:donetskmeteo@dnr.mecom.ru" class="top-link">✉ donetskmeteo@dnr.mecom.ru</a>
+            <a href="tel:+79494858924" class="top-link">📞 +7 (949) 485-89-24</a>
+            <a href="login.html" class="top-link top-link--right">🔐 Вход</a>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo-area" style="text-decoration:none;color:inherit">
+                <div class="logo-icon">🌤</div>
+                <div class="logo-text">
+                    <span class="logo-title">ФГБУ "УГМС по ДНР"</span>
+                    <span class="logo-sub">Управление по гидрометеорологии и мониторингу окружающей среды</span>
+                </div>
+            </a>
+            <button class="toggle-theme" id="themeToggle" aria-label="Переключить тему">🌙</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+        <ul class="nav-list">
+            <li class="nav-item dropdown">
+                <a href="about.html" class="nav-link">Об учреждении</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#info">Общая информация</a></li>
+                    <li><a href="about.html#structure">Структура учреждения</a></li>
+                    <li><a href="about.html#history">История учреждения</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                    <li><a href="about.html#hydrology-dept">Отдел гидрологии</a></li>
+                    <li><a href="about.html#environment">ЦМЗОС</a></li>
+                    <li><a href="about.html#mariupol">Мариупольская ГМО</a></li>
+                    <li><a href="about.html#appeals">Работа с обращениями граждан</a></li>
+                    <li><a href="about.html#sout">Специальная оценка условий труда</a></li>
+                    <li><a href="about.html#vacancies">Вакансии</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="alerts.html" class="nav-link">Предупреждения</a>
+                <ul class="dropdown-menu">
+                    <li><a href="alerts.html#storm">Штормовые предупреждения об ОЯ</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                    <li><a href="alerts.html#criteria">Критерии ОЯ и НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="weather.html" class="nav-link">Погода</a>
+                <ul class="dropdown-menu">
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="weather.html#forecast-3">Прогноз на 1-3 сутки</a></li>
+                    <li><a href="weather.html#storm-warnings">Штормпредупреждения об ОЯ</a></li>
+                    <li><a href="weather.html#monthly">Месячные обзоры погоды</a></li>
+                    <li><a href="weather.html#probabilistic">Вероятностный прогноз</a></li>
+                    <li><a href="weather.html#climate-norms">Климатические нормы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="hydrology.html" class="nav-link">Гидрология</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hydrology.html#storm">Штормовые предупреждения</a></li>
+                    <li><a href="hydrology.html#flood-2026">Весеннее половодье 2026</a></li>
+                    <li><a href="hydrology.html#monthly-review">Обзор за месяц</a></li>
+                    <li><a href="hydrology.html#flood-rf">Справка о половодье РФ</a></li>
+                    <li><a href="hydrology.html#dangerous">Неблагоприятные и опасные явления</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="monitoring.html" class="nav-link">Мониторинг</a>
+                <ul class="dropdown-menu">
+                    <li><a href="monitoring.html#air">Мониторинг загрязнения воздуха</a></li>
+                    <li><a href="monitoring.html#reviews">Обзоры загрязнения воздуха</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="anti-corruption.html" class="nav-link">Противодействие коррупции</a>
+                <ul class="dropdown-menu">
+                    <li><a href="anti-corruption.html#normative">Нормативные акты</a></li>
+                    <li><a href="anti-corruption.html#expertise">Антикоррупционная экспертиза</a></li>
+                    <li><a href="anti-corruption.html#forms">Формы документов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="services.html" class="nav-link">Услуги</a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html#prices">Сборник цен</a></li>
+                    <li><a href="services.html#samples">Образцы запросов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-layout">
+        <div class="content">
+            <nav class="breadcrumbs">
+                <a href="/">Главная</a> / <span>Гидрология</span>
+            </nav>
+
+            <section class="hero" style="background:linear-gradient(135deg,#166534,#22c55e,#06b6d4);padding:40px 36px;text-align:center">
+                <h1 style="font-size:1.5rem;font-weight:700;margin-bottom:12px">🌊 Гидрология</h1>
+                <p style="font-size:.95rem;opacity:.9;max-width:640px;margin:0 auto;line-height:1.6">Оперативная гидрологическая информация: уровень воды на реках ДНР, штормовые предупреждения, обзоры половодья и паводков</p>
+            </section>
+
+            <section class="page-card" id="storm">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">⚠️ Штормовые предупреждения (гидрология)</h2>
+                <p class="page-text">Предупреждения об опасных гидрологических явлениях на водных объектах ДНР.</p>
+                <div style="background:#f0fdf4;border:1px solid #bbf7d0;border-radius:var(--radius-sm);padding:18px 20px;margin-top:12px;display:flex;align-items:center;gap:12px" class="dark-shim">
+                    <span style="font-size:1.3rem">✅</span>
+                    <div>
+                        <div style="font-weight:600;color:#166534;font-size:.88rem">На данный момент гидрологических предупреждений нет</div>
+                        <div style="font-size:.8rem;color:#166534;opacity:.75">По состоянию на 22 мая 2026 г.</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-card" id="flood-2026">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">📊 Весеннее половодье 2026</h2>
+                <p class="page-text">Оперативная информация о развитии весеннего половодья и дождевых паводков на реках ДНР в 2026 году.</p>
+                <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:var(--radius-sm);padding:18px 20px;margin-top:12px;display:flex;align-items:center;gap:12px" class="dark-shim">
+                    <span style="font-size:1.3rem">ℹ️</span>
+                    <div>
+                        <div style="font-weight:600;color:#92400e;font-size:.88rem">Уровень воды на реках ДНР в пределах нормы</div>
+                        <div style="font-size:.8rem;color:#92400e;opacity:.75">Превышения опасных отметок не зафиксировано</div>
+                    </div>
+                </div>
+                <h3 style="font-size:.95rem;font-weight:600;margin-top:20px;margin-bottom:10px">Уровни воды на гидрологических постах</h3>
+                <table class="weather-table">
+                    <thead>
+                        <tr><th>Река — пост</th><th>Уровень воды, см</th><th>Изменение за сутки</th><th>Опасная отметка, см</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>р. Северский Донец — с. Должанское</td><td>92</td><td style="color:#16a34a">▼ –3</td><td>400</td></tr>
+                        <tr><td>р. Кальмиус — г. Донецк</td><td>68</td><td style="color:#16a34a">▼ –1</td><td>350</td></tr>
+                        <tr><td>р. Крынка — с. Дмитровка</td><td>55</td><td style="color:#16a34a">▼ –2</td><td>300</td></tr>
+                        <tr><td>р. Волчья — с. Красногоровка</td><td>48</td><td style="color:#16a34a">▼ –1</td><td>280</td></tr>
+                    </tbody>
+                </table>
+                <p style="text-align:right;font-size:.78rem;color:var(--text-muted);margin-top:8px">Данные обновляются ежедневно</p>
+            </section>
+
+            <section style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                <section class="page-card" id="monthly-review">
+                    <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">📋 Обзор за месяц</h2>
+                    <p class="page-text">Ежемесячные обзоры гидрологической обстановки на водных объектах ДНР.</p>
+                    <ul class="page-list" style="margin-top:10px">
+                        <li>Апрель 2026 — уровни воды ниже нормы на 10–20 см</li>
+                        <li>Март 2026 — начало половодья, уровни на 5–15 см выше нормы</li>
+                        <li>Февраль 2026 — ледостав, уровни воды близкие к норме</li>
+                    </ul>
+                    <p style="margin-top:10px;font-size:.82rem;color:var(--text-muted)">Подробные обзоры готовятся к публикации.</p>
+                </section>
+
+                <section class="page-card" id="flood-rf">
+                    <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">🗺 Половодье в РФ</h2>
+                    <p class="page-text">Обзор ожидаемого характера весеннего половодья на реках Российской Федерации по данным Росгидромета.</p>
+                    <ul class="page-list" style="margin-top:10px">
+                        <li>Волжско-Камский регион — уровни выше нормы</li>
+                        <li>Центральная Россия — уровни близкие к норме</li>
+                        <li>Дальний Восток — уровни ниже нормы</li>
+                    </ul>
+                    <p style="margin-top:10px;font-size:.82rem;color:var(--text-muted)">Источник: <a href="https://meteoinfo.ru/" target="_blank">meteoinfo.ru</a></p>
+                </section>
+            </section>
+
+            <section class="page-card" id="dangerous">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">⚠️ Неблагоприятные и опасные гидрологические явления</h2>
+                <p class="page-text">Информация о критериях неблагоприятных (НГЯ) и опасных гидрологических явлений (ОЯ) на водных объектах ДНР.</p>
+                <table class="weather-table" style="margin-top:14px">
+                    <thead>
+                        <tr><th>Явление</th><th>НГЯ (неблагоприятное)</th><th>ОЯ (опасное)</th></tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Половодье / паводок</td><td>Выход воды на пойму</td><td>Затопление населённых пунктов</td></tr>
+                        <tr><td>Резкий подъём уровня воды</td><td>≥ 50 см за 12 ч</td><td>≥ 100 см за 12 ч</td></tr>
+                        <tr><td>Низкая межень</td><td>Уровень ниже проектных отметок водозабора</td><td>Полное пересыхание русла</td></tr>
+                        <tr><td>Заморные явления</td><td>Дефицит кислорода в воде</td><td>Массовая гибель рыбы</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-card" style="background:linear-gradient(135deg,#166534,#22c55e);color:#fff;border:none">
+                <h3 class="sidebar-title" style="color:#fff">🌊 Гидрологическая обстановка</h3>
+                <div style="display:flex;flex-direction:column;gap:8px;margin-top:4px">
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> Предупреждения: <strong>нет</strong></div>
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> Половодье: <strong>норма</strong></div>
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> ОЯ на реках: <strong>нет</strong></div>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📏 Основные реки ДНР</h3>
+                <ul class="sidebar-links" style="gap:4px">
+                    <li style="display:flex;justify-content:space-between;font-size:.82rem"><span>Северский Донец</span><span style="color:var(--text-muted)">1053 км</span></li>
+                    <li style="display:flex;justify-content:space-between;font-size:.82rem"><span>Кальмиус</span><span style="color:var(--text-muted)">209 км</span></li>
+                    <li style="display:flex;justify-content:space-between;font-size:.82rem"><span>Крынка</span><span style="color:var(--text-muted)">180 км</span></li>
+                    <li style="display:flex;justify-content:space-between;font-size:.82rem"><span>Волчья</span><span style="color:var(--text-muted)">323 км</span></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📞 Контакты</h3>
+                <ul class="sidebar-links" style="gap:4px">
+                    <li style="display:flex;gap:8px;align-items:center;font-size:.82rem"><span>📞</span> <a href="tel:+79494858924">+7 (949) 485-89-24</a></li>
+                    <li style="display:flex;gap:8px;align-items:flex-start;font-size:.82rem"><span>📧</span> <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🔗 Полезные ссылки</h3>
+                <ul class="sidebar-links">
+                    <li><a href="https://www.meteorf.gov.ru/" target="_blank">Росгидромет</a></li>
+                    <li><a href="https://meteoinfo.ru/" target="_blank">Гидрометцентр России</a></li>
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="alerts.html">Штормовые предупреждения</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ФГБУ "УГМС по ДНР"</h4>
+                <p>Федеральное государственное бюджетное учреждение «Управление по гидрометеорологии и мониторингу окружающей среды по Донецкой Народной Республике».</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>✉ <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></p>
+                <p>📞 <a href="tel:+79494858924">+7 (949) 485-89-24</a></p>
+                <p>📍 283086, ДНР, г. Донецк, ул. Первомайская, 28а</p>
+                <p><a href="contacts.html" class="footer-map-link">Показать на карте</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">Об учреждении</a></li>
+                    <li><a href="weather.html">Погода</a></li>
+                    <li><a href="hydrology.html">Гидрология</a></li>
+                    <li><a href="monitoring.html">Мониторинг</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ФГБУ "УГМС по ДНР" — 2025–2026</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Предупреждения — ФГБУ "УГМС по ДНР"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="mailto:donetskmeteo@dnr.mecom.ru" class="top-link">✉ donetskmeteo@dnr.mecom.ru</a>
+            <a href="tel:+79494858924" class="top-link">📞 +7 (949) 485-89-24</a>
+            <a href="login.html" class="top-link top-link--right">🔐 Вход</a>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo-area" style="text-decoration:none;color:inherit">
+                <div class="logo-icon">🌤</div>
+                <div class="logo-text">
+                    <span class="logo-title">ФГБУ "УГМС по ДНР"</span>
+                    <span class="logo-sub">Управление по гидрометеорологии и мониторингу окружающей среды</span>
+                </div>
+            </a>
+            <button class="toggle-theme" id="themeToggle" aria-label="Переключить тему">🌙</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+        <ul class="nav-list">
+            <li class="nav-item dropdown">
+                <a href="about.html" class="nav-link">Об учреждении</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#info">Общая информация</a></li>
+                    <li><a href="about.html#structure">Структура учреждения</a></li>
+                    <li><a href="about.html#history">История учреждения</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                    <li><a href="about.html#hydrology-dept">Отдел гидрологии</a></li>
+                    <li><a href="about.html#environment">ЦМЗОС</a></li>
+                    <li><a href="about.html#mariupol">Мариупольская ГМО</a></li>
+                    <li><a href="about.html#appeals">Работа с обращениями граждан</a></li>
+                    <li><a href="about.html#sout">Специальная оценка условий труда</a></li>
+                    <li><a href="about.html#vacancies">Вакансии</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="alerts.html" class="nav-link">Предупреждения</a>
+                <ul class="dropdown-menu">
+                    <li><a href="alerts.html#storm">Штормовые предупреждения об ОЯ</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                    <li><a href="alerts.html#criteria">Критерии ОЯ и НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="weather.html" class="nav-link">Погода</a>
+                <ul class="dropdown-menu">
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="weather.html#forecast-3">Прогноз на 1-3 сутки</a></li>
+                    <li><a href="weather.html#storm-warnings">Штормпредупреждения об ОЯ</a></li>
+                    <li><a href="weather.html#monthly">Месячные обзоры погоды</a></li>
+                    <li><a href="weather.html#probabilistic">Вероятностный прогноз</a></li>
+                    <li><a href="weather.html#climate-norms">Климатические нормы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="hydrology.html" class="nav-link">Гидрология</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hydrology.html#storm">Штормовые предупреждения</a></li>
+                    <li><a href="hydrology.html#flood-2026">Весеннее половодье 2026</a></li>
+                    <li><a href="hydrology.html#monthly-review">Обзор за месяц</a></li>
+                    <li><a href="hydrology.html#flood-rf">Справка о половодье РФ</a></li>
+                    <li><a href="hydrology.html#dangerous">Неблагоприятные и опасные явления</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="monitoring.html" class="nav-link">Мониторинг</a>
+                <ul class="dropdown-menu">
+                    <li><a href="monitoring.html#air">Мониторинг загрязнения воздуха</a></li>
+                    <li><a href="monitoring.html#reviews">Обзоры загрязнения воздуха</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="anti-corruption.html" class="nav-link">Противодействие коррупции</a>
+                <ul class="dropdown-menu">
+                    <li><a href="anti-corruption.html#normative">Нормативные акты</a></li>
+                    <li><a href="anti-corruption.html#expertise">Антикоррупционная экспертиза</a></li>
+                    <li><a href="anti-corruption.html#forms">Формы документов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="services.html" class="nav-link">Услуги</a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html#prices">Сборник цен</a></li>
+                    <li><a href="services.html#samples">Образцы запросов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-layout">
+        <div class="content">
+            <nav class="breadcrumbs">
+                <a href="/">Главная</a> / <span>Предупреждения</span>
+            </nav>
+
+            <section class="hero" style="background:linear-gradient(135deg,#b91c1c,#dc2626,#f97316);padding:40px 36px;text-align:center">
+                <h1 style="font-size:1.5rem;font-weight:700;margin-bottom:12px">⚠️ Штормовые предупреждения и НМУ</h1>
+                <p style="font-size:.95rem;opacity:.9;max-width:640px;margin:0 auto;line-height:1.6">Оперативная информация об опасных и неблагоприятных гидрометеорологических явлениях на территории Донецкой Народной Республики</p>
+            </section>
+
+            <section class="page-card" id="storm">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">🌀 Штормовые предупреждения об ОЯ</h2>
+                <p class="page-text">Здесь публикуются штормовые предупреждения об опасных (ОЯ) и неблагоприятных (НГЯ) гидрометеорологических явлениях на территории Донецкой Народной Республики.</p>
+                <div style="background:#fef2f2;border:1px solid #fecaca;border-radius:var(--radius-sm);padding:20px;margin-top:12px;display:flex;align-items:center;gap:12px" class="dark-shim">
+                    <span style="font-size:1.4rem">✅</span>
+                    <div>
+                        <div style="font-weight:600;color:#991b1b;font-size:.88rem">На данный момент штормовых предупреждений нет</div>
+                        <div style="font-size:.8rem;color:#b91c1c;opacity:.75">По состоянию на 22 мая 2026 г.</div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="page-card" id="nmu">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">🌫 Информация о НМУ</h2>
+                <p class="page-text">Неблагоприятные метеорологические условия (НМУ) — метеорологические условия, способствующие накоплению вредных (загрязняющих) веществ в приземном слое атмосферы.</p>
+                <div style="background:#fffbeb;border:1px solid #fde68a;border-radius:var(--radius-sm);padding:20px;margin-top:12px;display:flex;align-items:center;gap:12px" class="dark-shim">
+                    <span style="font-size:1.4rem">✅</span>
+                    <div>
+                        <div style="font-weight:600;color:#92400e;font-size:.88rem">На данный момент информация о НМУ отсутствует</div>
+                        <div style="font-size:.8rem;color:#92400e;opacity:.75">По состоянию на 22 мая 2026 г.</div>
+                    </div>
+                </div>
+
+                <h3 style="font-size:.95rem;font-weight:600;margin-top:20px;margin-bottom:10px">Степени НМУ</h3>
+                <table class="weather-table">
+                    <thead>
+                        <tr>
+                            <th>Степень</th>
+                            <th>Характеристика</th>
+                            <th>Необходимые мероприятия</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td><span style="background:#fef9c3;color:#854d0e;padding:2px 10px;border-radius:4px;font-weight:600;font-size:.8rem">I</span></td>
+                            <td>Слабый ветер, приземная инверсия</td>
+                            <td>Усиление контроля за выбросами</td>
+                        </tr>
+                        <tr>
+                            <td><span style="background:#fed7aa;color:#9a3412;padding:2px 10px;border-radius:4px;font-weight:600;font-size:.8rem">II</span></td>
+                            <td>Штиль, застой воздуха, туман</td>
+                            <td>Сокращение выбросов на 15–20 %</td>
+                        </tr>
+                        <tr>
+                            <td><span style="background:#fecaca;color:#991b1b;padding:2px 10px;border-radius:4px;font-weight:600;font-size:.8rem">III</span></td>
+                            <td>Аномально неблагоприятные условия</td>
+                            <td>Сокращение выбросов на 40–60 %</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+
+            <section class="page-card" id="criteria">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">📋 Критерии ОЯ и НГЯ</h2>
+                <p class="page-text">Опасные метеорологические явления (ОЯ) — природные процессы и явления, которые по своей интенсивности могут причинить значительный ущерб и угрожать безопасности людей.</p>
+                <p class="page-text">Неблагоприятные гидрометеорологические явления (НГЯ) — явления, которые затрудняют деятельность отраслей экономики, но не достигают критериев ОЯ.</p>
+
+                <h3 style="font-size:.95rem;font-weight:600;margin-top:20px;margin-bottom:10px">Метеорологические критерии</h3>
+                <table class="weather-table">
+                    <thead>
+                        <tr>
+                            <th>Явление</th>
+                            <th>ОЯ (опасное)</th>
+                            <th>НГЯ (неблагоприятное)</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr><td>Очень сильный ветер</td><td>≥ 33 м/с (порывы)</td><td>≥ 25 м/с</td></tr>
+                        <tr><td>Очень сильный дождь</td><td>≥ 50 мм за 12 ч</td><td>≥ 30 мм за 12 ч</td></tr>
+                        <tr><td>Сильный ливень</td><td>≥ 30 мм за 1 ч</td><td>≥ 20 мм за 1 ч</td></tr>
+                        <tr><td>Очень сильный снег</td><td>≥ 20 мм за 12 ч</td><td>≥ 15 мм за 12 ч</td></tr>
+                        <tr><td>Сильная жара</td><td>≥ +40 °C</td><td>≥ +35 °C</td></tr>
+                        <tr><td>Сильный мороз</td><td>≤ –35 °C</td><td>≤ –30 °C</td></tr>
+                        <tr><td>Сильная метель</td><td>—</td><td>≥ 15 м/с при снегопаде</td></tr>
+                        <tr><td>Гололёдно-изморозевые отложения</td><td>≥ 35 мм</td><td>≥ 20 мм</td></tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-card" style="background:linear-gradient(135deg,#b91c1c,#dc2626);color:#fff;border:none">
+                <h3 class="sidebar-title" style="color:#fff">⚠️ Статус предупреждений</h3>
+                <div style="display:flex;flex-direction:column;gap:10px;margin-top:4px">
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> Штормовые ОЯ: <strong>нет</strong></div>
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> НМУ: <strong>нет</strong></div>
+                    <div style="display:flex;align-items:center;gap:8px;font-size:.85rem"><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:#22c55e"></span> Гидрология: <strong>нет</strong></div>
+                </div>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📋 Цветовые коды опасности</h3>
+                <ul class="sidebar-links" style="gap:6px">
+                    <li style="display:flex;align-items:center;gap:8px;font-size:.82rem"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#22c55e"></span> Зелёный — погода безопасна</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:.82rem"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#eab308"></span> Жёлтый — потенциально опасно</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:.82rem"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#f97316"></span> Оранжевый — опасно</li>
+                    <li style="display:flex;align-items:center;gap:8px;font-size:.82rem"><span style="display:inline-block;width:14px;height:14px;border-radius:4px;background:#ef4444"></span> Красный — чрезвычайно опасно</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📞 Контакты для экстренных запросов</h3>
+                <ul class="sidebar-links" style="gap:4px">
+                    <li style="display:flex;gap:8px;align-items:center;font-size:.82rem"><span>📞</span> <a href="tel:+79494858924">+7 (949) 485-89-24</a></li>
+                    <li style="display:flex;gap:8px;align-items:flex-start;font-size:.82rem"><span>📧</span> <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📅 Архив предупреждений</h3>
+                <ul class="sidebar-links">
+                    <li><a href="hydrology.html#flood-2026">Половодье 2026</a></li>
+                    <li><a href="weather.html#monthly">Месячные обзоры погоды</a></li>
+                    <li><a href="weather.html#storm-warnings">Архив штормпредупреждений</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🔗 Полезные ссылки</h3>
+                <ul class="sidebar-links">
+                    <li><a href="https://meteoinfo.ru/" target="_blank">Гидрометцентр России</a></li>
+                    <li><a href="https://www.meteorf.gov.ru/" target="_blank">Росгидромет</a></li>
+                    <li><a href="hydrology.html#dangerous">Неблагоприятные и опасные гидрологические явления</a></li>
+                    <li><a href="monitoring.html#air">Мониторинг загрязнения воздуха</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ФГБУ "УГМС по ДНР"</h4>
+                <p>Федеральное государственное бюджетное учреждение «Управление по гидрометеорологии и мониторингу окружающей среды по Донецкой Народной Республике».</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>✉ <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></p>
+                <p>📞 <a href="tel:+79494858924">+7 (949) 485-89-24</a></p>
+                <p>📍 283086, ДНР, г. Донецк, ул. Первомайская, 28а</p>
+                <p><a href="contacts.html" class="footer-map-link">Показать на карте</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">Об учреждении</a></li>
+                    <li><a href="weather.html">Погода</a></li>
+                    <li><a href="hydrology.html">Гидрология</a></li>
+                    <li><a href="monitoring.html">Мониторинг</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ФГБУ "УГМС по ДНР" — 2025–2026</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

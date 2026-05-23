@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>ФГБУ "УГМС по ДНР" — donetskmeteo.ru</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="mailto:donetskmeteo@dnr.mecom.ru" class="top-link">✉ donetskmeteo@dnr.mecom.ru</a>
+            <a href="tel:+79494858924" class="top-link">📞 +7 (949) 485-89-24</a>
+            <a href="login.html" class="top-link top-link--right">🔐 Вход</a>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo-area" style="text-decoration:none;color:inherit">
+                <div class="logo-icon">🌤</div>
+                <div class="logo-text">
+                    <span class="logo-title">ФГБУ "УГМС по ДНР"</span>
+                    <span class="logo-sub">Управление по гидрометеорологии и мониторингу окружающей среды</span>
+                </div>
+            </a>
+            <button class="toggle-theme" id="themeToggle" aria-label="Переключить тему">🌙</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+        <ul class="nav-list">
+            <li class="nav-item dropdown">
+                <a href="about.html" class="nav-link">Об учреждении</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#info">Общая информация</a></li>
+                    <li><a href="about.html#structure">Структура учреждения</a></li>
+                    <li><a href="about.html#history">История учреждения</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                    <li><a href="about.html#hydrology-dept">Отдел гидрологии</a></li>
+                    <li><a href="about.html#environment">ЦМЗОС</a></li>
+                    <li><a href="about.html#mariupol">Мариупольская ГМО</a></li>
+                    <li><a href="about.html#vacancies">Вакансии</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="alerts.html" class="nav-link">Предупреждения</a>
+                <ul class="dropdown-menu">
+                    <li><a href="alerts.html#storm">Штормовые предупреждения об ОЯ</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                    <li><a href="alerts.html#criteria">Критерии ОЯ и НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="weather.html" class="nav-link">Погода</a>
+                <ul class="dropdown-menu">
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="weather.html#forecast-3">Прогноз на 1-3 сутки</a></li>
+                    <li><a href="weather.html#storm-warnings">Штормпредупреждения об ОЯ</a></li>
+                    <li><a href="weather.html#monthly">Месячные обзоры погоды</a></li>
+                    <li><a href="weather.html#probabilistic">Вероятностный прогноз</a></li>
+                    <li><a href="weather.html#climate-norms">Климатические нормы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="hydrology.html" class="nav-link">Гидрология</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hydrology.html#storm">Штормовые предупреждения</a></li>
+                    <li><a href="hydrology.html#flood-2026">Весеннее половодье 2026</a></li>
+                    <li><a href="hydrology.html#monthly-review">Обзор за месяц</a></li>
+                    <li><a href="hydrology.html#flood-rf">Справка о половодье РФ</a></li>
+                    <li><a href="hydrology.html#dangerous">Неблагоприятные и опасные явления</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="monitoring.html" class="nav-link">Мониторинг</a>
+                <ul class="dropdown-menu">
+                    <li><a href="monitoring.html#air">Мониторинг загрязнения воздуха</a></li>
+                    <li><a href="monitoring.html#reviews">Обзоры загрязнения воздуха</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="anti-corruption.html" class="nav-link">Противодействие коррупции</a>
+                <ul class="dropdown-menu">
+                    <li><a href="anti-corruption.html#normative">Нормативные акты</a></li>
+                    <li><a href="anti-corruption.html#expertise">Антикоррупционная экспертиза</a></li>
+                    <li><a href="anti-corruption.html#forms">Формы документов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="services.html" class="nav-link">Услуги</a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html#prices">Сборник цен</a></li>
+                    <li><a href="services.html#samples">Образцы запросов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-layout">
+        <div class="content">
+            <section class="hero">
+                <h1 class="hero-title">Федеральное государственное бюджетное учреждение<br>
+                    <span>«Управление по гидрометеорологии и мониторингу<br>окружающей среды по Донецкой Народной Республике»</span>
+                </h1>
+            </section>
+
+            <section class="forecast-tabs">
+                <button class="tab active" data-city="donetsk">📍 Донецк</button>
+                <button class="tab" data-city="region">📍 Донецкая Народная Республика</button>
+            </section>
+
+            <section class="forecast" id="forecastWidget">
+                <div class="forecast-grid" id="forecastGrid"></div>
+            </section>
+
+            <section class="map-link-card">
+                <a href="weather-map.html" class="map-link">
+                    <span class="map-link-icon">🗺</span>
+                    <span class="map-link-text">Карта фактической погоды</span>
+                    <span class="map-link-arrow">→</span>
+                </a>
+                <p class="map-link-hint">Кликните по интересующему вас объекту для отображения данных</p>
+            </section>
+
+            <section class="news-section">
+                <h2 class="section-title">📰 Анонсы последних новостей</h2>
+                <div class="news-grid" id="newsGrid"></div>
+                <a href="news.html" class="news-all">Все новости →</a>
+            </section>
+
+            <section class="about">
+                <p>Федеральная служба по гидрометеорологии и мониторингу окружающей среды в своей деятельности руководствуется Конституцией Российской Федерации, федеральными конституционными законами, федеральными законами, указами и распоряжениями Президента Российской Федерации, постановлениями и распоряжениями Правительства Российской Федерации, нормативными правовыми актами Министерства природных ресурсов и экологии Российской Федерации, а также другими нормативными и правовыми актами.</p>
+            </section>
+
+            <section class="banners">
+                <a href="hydrology.html#flood-2026" class="banner" style="background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.85rem;padding:20px 32px;border-radius:var(--radius-sm);min-height:60px;text-decoration:none">Половодье 2026</a>
+                <a href="https://объясняем.рф" target="_blank" rel="noopener" class="banner" style="background:linear-gradient(135deg,#7c3aed,#a78bfa);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.85rem;padding:20px 32px;border-radius:var(--radius-sm);min-height:60px;text-decoration:none">Объясняем.РФ</a>
+                <a href="https://may9.ru/" target="_blank" rel="noopener" class="banner" style="background:linear-gradient(135deg,#dc2626,#ef4444);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.85rem;padding:20px 32px;border-radius:var(--radius-sm);min-height:60px;text-decoration:none">Победа</a>
+            </section>
+
+        </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🔗 Полезные ссылки</h3>
+                <ul class="sidebar-links">
+                    <li><a href="https://www.mnr.gov.ru/" target="_blank">Минприроды России</a></li>
+                    <li><a href="https://www.meteorf.gov.ru/" target="_blank">Росгидромет</a></li>
+                    <li><a href="https://meteoinfo.ru/" target="_blank">Гидрометцентр России</a></li>
+                    <li><a href="https://www.meteorf.gov.ru/" target="_blank">Российское гидрометеорологическое общество</a></li>
+                    <li><a href="http://yugmeteo.ru/" target="_blank">Департамент Росгидромета по ЮФО и СКФО</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📋 Образцы запросов</h3>
+                <ul class="sidebar-links sidebar-links--docs">
+                    <li><a href="#">📄 Запрос гидрометеоинформации (Word, 73.5Kb)</a></li>
+                    <li><a href="#">📄 Запрос фоновых концентраций (Word, 56Kb)</a></li>
+                    <li><a href="#">📄 Запрос по обследованию водных объектов (Word, 69.5Kb)</a></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card sidebar-card--center">
+                <h3 class="sidebar-title">Роза ветров</h3>
+                <svg viewBox="0 0 200 200" style="width:180px;height:180px">
+                    <circle cx="100" cy="100" r="90" fill="none" stroke="var(--border)" stroke-width="0.5"/>
+                    <circle cx="100" cy="100" r="67.5" fill="none" stroke="var(--border)" stroke-width="0.3" stroke-dasharray="3,3"/>
+                    <circle cx="100" cy="100" r="45" fill="none" stroke="var(--border)" stroke-width="0.3" stroke-dasharray="3,3"/>
+                    <circle cx="100" cy="100" r="22.5" fill="none" stroke="var(--border)" stroke-width="0.3" stroke-dasharray="3,3"/>
+                    <line x1="10" y1="100" x2="190" y2="100" stroke="var(--border)" stroke-width="0.3"/>
+                    <line x1="100" y1="10" x2="100" y2="190" stroke="var(--border)" stroke-width="0.3"/>
+                    <text x="100" y="12" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="700">С</text>
+                    <text x="100" y="194" text-anchor="middle" fill="var(--text)" font-size="11" font-weight="700">Ю</text>
+                    <text x="196" y="105" text-anchor="end" fill="var(--text)" font-size="11" font-weight="700">В</text>
+                    <text x="4" y="105" text-anchor="start" fill="var(--text)" font-size="11" font-weight="700">З</text>
+                    <text x="140" y="14" text-anchor="middle" fill="var(--text)" font-size="9">СВ</text>
+                    <text x="145" y="192" text-anchor="middle" fill="var(--text)" font-size="9">ЮВ</text>
+                    <text x="55" y="14" text-anchor="middle" fill="var(--text)" font-size="9">СЗ</text>
+                    <text x="60" y="192" text-anchor="middle" fill="var(--text)" font-size="9">ЮЗ</text>
+                    <polygon points="100,100 81,30 95,30 100,10" fill="#2563eb" opacity="0.7"/>
+                    <polygon points="100,100 108,29 126,39 145,50" fill="#2563eb" opacity="0.55"/>
+                    <polygon points="100,100 170,85 170,95 190,100" fill="#2563eb" opacity="0.7"/>
+                    <polygon points="100,100 170,108 155,140 145,150" fill="#2563eb" opacity="0.4"/>
+                    <polygon points="100,100 81,170 100,170 100,190" fill="#2563eb" opacity="0.5"/>
+                    <polygon points="100,100 55,160 45,145 60,192" fill="#2563eb" opacity="0.3"/>
+                    <polygon points="100,100 30,100 30,115 10,100" fill="#2563eb" opacity="0.45"/>
+                    <polygon points="100,100 45,55 55,50 40,15" fill="#2563eb" opacity="0.35"/>
+                </svg>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🌅 Восход / Закат</h3>
+                <table style="width:100%;font-size:.82rem;border-collapse:collapse">
+                    <tr><td style="padding:4px 0;color:var(--text-muted)">Восход</td><td style="padding:4px 0;text-align:right;font-weight:600">04:38</td></tr>
+                    <tr><td style="padding:4px 0;color:var(--text-muted)">Закат</td><td style="padding:4px 0;text-align:right;font-weight:600">20:08</td></tr>
+                    <tr><td style="padding:4px 0;color:var(--text-muted)">Долгота дня</td><td style="padding:4px 0;text-align:right;font-weight:600">15ч 30м</td></tr>
+                </table>
+            </div>
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🌙 Фаза Луны</h3>
+                <div style="display:flex;align-items:center;gap:12px">
+                    <span style="font-size:2rem">🌒</span>
+                    <div>
+                        <div style="font-weight:600;font-size:.9rem">Растущая</div>
+                        <div style="font-size:.78rem;color:var(--text-muted)">22 мая 2026</div>
+                    </div>
+                </div>
+            </div>
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🧲 Геомагнитная обстановка</h3>
+                <div style="display:flex;align-items:center;gap:10px">
+                    <span style="display:inline-block;width:12px;height:12px;border-radius:50%;background:#22c55e"></span>
+                    <span style="font-size:.85rem">Спокойно (Kp = 2)</span>
+                </div>
+            </div>
+        </aside>
+    </main>
+
+    <div class="map-full">
+        <h2 class="section-title">🗺 Карта погоды</h2>
+        <div id="indexMap" style="width:100%;height:450px;border-radius:var(--radius-sm)"></div>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ФГБУ "УГМС по ДНР"</h4>
+                <p>Федеральное государственное бюджетное учреждение «Управление по гидрометеорологии и мониторингу окружающей среды по Донецкой Народной Республике».</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>✉ <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></p>
+                <p>📞 <a href="tel:+79494858924">+7 (949) 485-89-24</a></p>
+                <p>📍 283086, ДНР, г. Донецк, ул. Первомайская, 28а</p>
+                <p><a href="contacts.html" class="footer-map-link">Показать на карте</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">Об учреждении</a></li>
+                    <li><a href="weather.html">Погода</a></li>
+                    <li><a href="hydrology.html">Гидрология</a></li>
+                    <li><a href="monitoring.html">Мониторинг</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ФГБУ "УГМС по ДНР" — 2025–2026</p>
+        </div>
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            var el = document.getElementById('indexMap');
+            if (!el) return;
+            var map = L.map('indexMap', {
+                zoomControl: false
+            }).setView([48.0159, 37.8028], 9);
+            L.control.zoom({
+                zoomInText: '+',
+                zoomOutText: '-',
+                zoomInTitle: 'Приблизить',
+                zoomOutTitle: 'Отдалить'
+            }).addTo(map);
+            L.tileLayer('https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png', {
+                maxZoom: 18,
+                attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OSM</a>, <a href="https://carto.com/">CARTO</a>'
+            }).addTo(map);
+
+            var stations = [
+                { name: 'Донецк', lat: 48.0159, lon: 37.8028, temp: '+15 °C' },
+                { name: 'Мариуполь', lat: 47.0971, lon: 37.5434, temp: '+14 °C' },
+                { name: 'Горловка', lat: 48.3357, lon: 38.0433, temp: '+14 °C' },
+                { name: 'Макеевка', lat: 48.0478, lon: 37.9658, temp: '+15 °C' },
+            ];
+            stations.forEach(function(s) {
+                var marker = L.marker([s.lat, s.lon]).addTo(map);
+                marker.bindPopup('<b>' + s.name + '</b><br>\uD83C\uDF21 ' + s.temp);
+                marker.bindTooltip(s.name, { permanent: true, direction: 'top', offset: [0, -8], className: 'map-label' });
+            });
+            setTimeout(function() { map.invalidateSize(); }, 100);
+            setTimeout(function() { map.invalidateSize(); }, 500);
+            window.addEventListener('resize', function() { map.invalidateSize(); });
+            map.whenReady(function() { map.invalidateSize(); });
+        });
+    </script>
+    <script src="js/app.js"></script>
+</body>
+</html>

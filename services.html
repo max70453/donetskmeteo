@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Услуги — ФГБУ "УГМС по ДНР"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="mailto:donetskmeteo@dnr.mecom.ru" class="top-link">✉ donetskmeteo@dnr.mecom.ru</a>
+            <a href="tel:+79494858924" class="top-link">📞 +7 (949) 485-89-24</a>
+            <a href="login.html" class="top-link top-link--right">🔐 Вход</a>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo-area" style="text-decoration:none;color:inherit">
+                <div class="logo-icon">🌤</div>
+                <div class="logo-text">
+                    <span class="logo-title">ФГБУ "УГМС по ДНР"</span>
+                    <span class="logo-sub">Управление по гидрометеорологии и мониторингу окружающей среды</span>
+                </div>
+            </a>
+            <button class="toggle-theme" id="themeToggle" aria-label="Переключить тему">🌙</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+        <ul class="nav-list">
+            <li class="nav-item dropdown">
+                <a href="about.html" class="nav-link">Об учреждении</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#info">Общая информация</a></li>
+                    <li><a href="about.html#structure">Структура учреждения</a></li>
+                    <li><a href="about.html#history">История учреждения</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                    <li><a href="about.html#hydrology-dept">Отдел гидрологии</a></li>
+                    <li><a href="about.html#environment">ЦМЗОС</a></li>
+                    <li><a href="about.html#mariupol">Мариупольская ГМО</a></li>
+                    <li><a href="about.html#appeals">Работа с обращениями граждан</a></li>
+                    <li><a href="about.html#sout">Специальная оценка условий труда</a></li>
+                    <li><a href="about.html#vacancies">Вакансии</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="alerts.html" class="nav-link">Предупреждения</a>
+                <ul class="dropdown-menu">
+                    <li><a href="alerts.html#storm">Штормовые предупреждения об ОЯ</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                    <li><a href="alerts.html#criteria">Критерии ОЯ и НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="weather.html" class="nav-link">Погода</a>
+                <ul class="dropdown-menu">
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="weather.html#forecast-3">Прогноз на 1-3 сутки</a></li>
+                    <li><a href="weather.html#storm-warnings">Штормпредупреждения об ОЯ</a></li>
+                    <li><a href="weather.html#monthly">Месячные обзоры погоды</a></li>
+                    <li><a href="weather.html#probabilistic">Вероятностный прогноз</a></li>
+                    <li><a href="weather.html#climate-norms">Климатические нормы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="hydrology.html" class="nav-link">Гидрология</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hydrology.html#storm">Штормовые предупреждения</a></li>
+                    <li><a href="hydrology.html#flood-2026">Весеннее половодье 2026</a></li>
+                    <li><a href="hydrology.html#monthly-review">Обзор за месяц</a></li>
+                    <li><a href="hydrology.html#flood-rf">Справка о половодье РФ</a></li>
+                    <li><a href="hydrology.html#dangerous">Неблагоприятные и опасные явления</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="monitoring.html" class="nav-link">Мониторинг</a>
+                <ul class="dropdown-menu">
+                    <li><a href="monitoring.html#air">Мониторинг загрязнения воздуха</a></li>
+                    <li><a href="monitoring.html#reviews">Обзоры загрязнения воздуха</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="anti-corruption.html" class="nav-link">Противодействие коррупции</a>
+                <ul class="dropdown-menu">
+                    <li><a href="anti-corruption.html#normative">Нормативные акты</a></li>
+                    <li><a href="anti-corruption.html#expertise">Антикоррупционная экспертиза</a></li>
+                    <li><a href="anti-corruption.html#forms">Формы документов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="services.html" class="nav-link">Услуги</a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html#prices">Сборник цен</a></li>
+                    <li><a href="services.html#samples">Образцы запросов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-layout">
+        <div class="content">
+            <nav class="breadcrumbs">
+                <a href="/">Главная</a> / <span>Услуги</span>
+            </nav>
+
+            <section class="hero" style="background:linear-gradient(135deg,#0369a1,#06b6d4,#22c55e);padding:40px 36px;text-align:center">
+                <h1 style="font-size:1.5rem;font-weight:700;margin-bottom:12px">🛠 Услуги ФГБУ "УГМС по ДНР"</h1>
+                <p style="font-size:.95rem;opacity:.9;max-width:640px;margin:0 auto;line-height:1.6">Гидрометеорологическое обеспечение, мониторинг окружающей среды, информационные услуги для органов власти, организаций и населения</p>
+            </section>
+
+            <section style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                <section class="page-card">
+                    <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">🌤 Гидрометеорологические услуги</h2>
+                    <ul class="page-list">
+                        <li>Прогнозы погоды на 1–3 суток</li>
+                        <li>Прогнозы на месяц и сезон</li>
+                        <li>Штормовые предупреждения об ОЯ</li>
+                        <li>Справки о фактической погоде</li>
+                        <li>Климатические характеристики</li>
+                    </ul>
+                </section>
+
+                <section class="page-card">
+                    <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">🌊 Гидрологические услуги</h2>
+                    <ul class="page-list">
+                        <li>Данные об уровнях воды на реках</li>
+                        <li>Прогнозы весеннего половодья</li>
+                        <li>Гидрологические характеристики</li>
+                        <li>Справки о режиме водных объектов</li>
+                    </ul>
+                </section>
+
+                <section class="page-card">
+                    <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">🌿 Экологический мониторинг</h2>
+                    <ul class="page-list">
+                        <li>Данные о загрязнении атмосферного воздуха</li>
+                        <li>Качество поверхностных вод</li>
+                        <li>Загрязнение почв</li>
+                        <li>Разовые обследования по заявкам</li>
+                    </ul>
+                </section>
+
+                <section class="page-card">
+                    <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">📊 Информационные услуги</h2>
+                    <ul class="page-list">
+                        <li>Справки о погодных условиях за период</li>
+                        <li>Фоновые концентрации загрязняющих веществ</li>
+                        <li>Гидрометеорологическая информация для проектирования</li>
+                        <li>Экспертная оценка метеоусловий</li>
+                    </ul>
+                </section>
+            </section>
+
+            <section class="page-card" id="prices">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">💰 Сборник цен</h2>
+                <p class="page-text">Сборник цен на услуги в области гидрометеорологии и мониторинга окружающей среды, предоставляемые ФГБУ "УГМС по ДНР", разработан и утверждён в установленном порядке.</p>
+                <p class="page-text">Для получения актуальной информации о стоимости услуг обращайтесь по телефону или направляйте запрос на электронную почту.</p>
+                <div style="display:flex;gap:12px;margin-top:12px;flex-wrap:wrap">
+                    <a href="tel:+79494858924" style="display:inline-flex;align-items:center;gap:6px;padding:10px 20px;background:var(--primary);color:#fff;border-radius:var(--radius-xs);text-decoration:none;font-weight:600;font-size:.85rem">📞 +7 (949) 485-89-24</a>
+                    <a href="mailto:donetskmeteo@dnr.mecom.ru" style="display:inline-flex;align-items:center;gap:6px;padding:10px 20px;background:var(--surface-hover);color:var(--text);border:1px solid var(--border);border-radius:var(--radius-xs);text-decoration:none;font-weight:600;font-size:.85rem">📧 donetskmeteo@dnr.mecom.ru</a>
+                </div>
+            </section>
+
+            <section class="page-card" id="samples">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">📄 Образцы запросов</h2>
+                <p class="page-text">Для получения гидрометеорологической информации необходимо направить соответствующий запрос по установленной форме.</p>
+                <ul class="page-list page-list--docs" style="margin-top:12px">
+                    <li><a href="#">📄 Запрос на предоставление гидрометеорологической информации (Word, 73.5 Kb)</a></li>
+                    <li><a href="#">📄 Запрос на предоставление фоновых концентраций (Word, 56 Kb)</a></li>
+                    <li><a href="#">📄 Запрос по обследованию водных объектов (ГВР) (Word, 69.5 Kb)</a></li>
+                    <li><a href="#">📄 Запрос на предоставление климатической справки (Word, 48 Kb)</a></li>
+                </ul>
+            </section>
+
+            <section class="page-card" style="background:var(--surface-hover);border:1px solid var(--border)">
+                <h2 class="page-title page-title--sm" style="display:flex;align-items:center;gap:8px">📋 Порядок получения услуг</h2>
+                <ol class="page-list" style="list-style:decimal;padding-left:20px;gap:8px">
+                    <li style="padding-left:20px">Направьте запрос по установленной форме</li>
+                    <li style="padding-left:20px">Заключите договор на оказание услуги</li>
+                    <li style="padding-left:20px">Произведите оплату согласно выставленному счёту</li>
+                    <li style="padding-left:20px">Получите результат в согласованные сроки</li>
+                </ol>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-card" style="background:linear-gradient(135deg,#0369a1,#06b6d4);color:#fff;border:none">
+                <h3 class="sidebar-title" style="color:#fff">🛠 Наши услуги</h3>
+                <ul class="sidebar-links" style="gap:6px;margin-top:4px">
+                    <li style="font-size:.82rem;opacity:.9">✓ Гидрометеорологическое обеспечение</li>
+                    <li style="font-size:.82rem;opacity:.9">✓ Гидрологическое обеспечение</li>
+                    <li style="font-size:.82rem;opacity:.9">✓ Мониторинг окружающей среды</li>
+                    <li style="font-size:.82rem;opacity:.9">✓ Информационные услуги</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📞 Контакты для заказа</h3>
+                <ul class="sidebar-links" style="gap:4px">
+                    <li style="display:flex;gap:8px;align-items:center;font-size:.82rem"><span>📞</span> <a href="tel:+79494858924">+7 (949) 485-89-24</a></li>
+                    <li style="display:flex;gap:8px;align-items:flex-start;font-size:.82rem"><span>📧</span> <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></li>
+                    <li style="display:flex;gap:8px;align-items:flex-start;font-size:.82rem"><span>📍</span> <span style="color:var(--text-secondary)">ул. Первомайская, 28а, Донецк</span></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🕐 Часы приёма</h3>
+                <ul class="sidebar-links" style="gap:3px">
+                    <li style="display:flex;justify-content:space-between;font-size:.82rem"><span>Пн–Пт</span><span style="font-weight:600">08:00 – 17:00</span></li>
+                    <li style="display:flex;justify-content:space-between;font-size:.82rem"><span>Обед</span><span style="font-weight:600">12:00 – 13:00</span></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🔗 Полезные ссылки</h3>
+                <ul class="sidebar-links">
+                    <li><a href="https://www.meteorf.gov.ru/" target="_blank">Росгидромет</a></li>
+                    <li><a href="https://meteoinfo.ru/" target="_blank">Гидрометцентр России</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ФГБУ "УГМС по ДНР"</h4>
+                <p>Федеральное государственное бюджетное учреждение «Управление по гидрометеорологии и мониторингу окружающей среды по Донецкой Народной Республике».</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>✉ <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></p>
+                <p>📞 <a href="tel:+79494858924">+7 (949) 485-89-24</a></p>
+                <p>📍 283086, ДНР, г. Донецк, ул. Первомайская, 28а</p>
+                <p><a href="contacts.html" class="footer-map-link">Показать на карте</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">Об учреждении</a></li>
+                    <li><a href="weather.html">Погода</a></li>
+                    <li><a href="hydrology.html">Гидрология</a></li>
+                    <li><a href="monitoring.html">Мониторинг</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ФГБУ "УГМС по ДНР" — 2025–2026</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

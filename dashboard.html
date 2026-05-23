@@ -1,0 +1,460 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Панель управления — ФГБУ "УГМС по ДНР"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="mailto:donetskmeteo@dnr.mecom.ru" class="top-link">✉ donetskmeteo@dnr.mecom.ru</a>
+            <a href="tel:+79494858924" class="top-link">📞 +7 (949) 485-89-24</a>
+            <a href="#" class="top-link top-link--right" id="logoutBtn">🚪 Выйти</a>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo-area" style="text-decoration:none;color:inherit">
+                <div class="logo-icon">🌤</div>
+                <div class="logo-text">
+                    <span class="logo-title">ФГБУ "УГМС по ДНР"</span>
+                    <span class="logo-sub">Управление по гидрометеорологии и мониторингу окружающей среды</span>
+                </div>
+            </a>
+            <button class="toggle-theme" id="themeToggle" aria-label="Переключить тему">🌙</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+        <ul class="nav-list">
+            <li class="nav-item dropdown">
+                <a href="about.html" class="nav-link">Об учреждении</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#info">Общая информация</a></li>
+                    <li><a href="about.html#structure">Структура учреждения</a></li>
+                    <li><a href="about.html#history">История учреждения</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                    <li><a href="about.html#hydrology-dept">Отдел гидрологии</a></li>
+                    <li><a href="about.html#environment">ЦМЗОС</a></li>
+                    <li><a href="about.html#mariupol">Мариупольская ГМО</a></li>
+                    <li><a href="about.html#appeals">Работа с обращениями граждан</a></li>
+                    <li><a href="about.html#sout">Специальная оценка условий труда</a></li>
+                    <li><a href="about.html#vacancies">Вакансии</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="alerts.html" class="nav-link">Предупреждения</a>
+                <ul class="dropdown-menu">
+                    <li><a href="alerts.html#storm">Штормовые предупреждения об ОЯ</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                    <li><a href="alerts.html#criteria">Критерии ОЯ и НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="weather.html" class="nav-link">Погода</a>
+                <ul class="dropdown-menu">
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="weather.html#forecast-3">Прогноз на 1-3 сутки</a></li>
+                    <li><a href="weather.html#storm-warnings">Штормпредупреждения об ОЯ</a></li>
+                    <li><a href="weather.html#monthly">Месячные обзоры погоды</a></li>
+                    <li><a href="weather.html#probabilistic">Вероятностный прогноз</a></li>
+                    <li><a href="weather.html#climate-norms">Климатические нормы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="hydrology.html" class="nav-link">Гидрология</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hydrology.html#storm">Штормовые предупреждения</a></li>
+                    <li><a href="hydrology.html#flood-2026">Весеннее половодье 2026</a></li>
+                    <li><a href="hydrology.html#monthly-review">Обзор за месяц</a></li>
+                    <li><a href="hydrology.html#flood-rf">Справка о половодье РФ</a></li>
+                    <li><a href="hydrology.html#dangerous">Неблагоприятные и опасные явления</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="monitoring.html" class="nav-link">Мониторинг</a>
+                <ul class="dropdown-menu">
+                    <li><a href="monitoring.html#air">Мониторинг загрязнения воздуха</a></li>
+                    <li><a href="monitoring.html#reviews">Обзоры загрязнения воздуха</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="anti-corruption.html" class="nav-link">Противодействие коррупции</a>
+                <ul class="dropdown-menu">
+                    <li><a href="anti-corruption.html#normative">Нормативные акты</a></li>
+                    <li><a href="anti-corruption.html#expertise">Антикоррупционная экспертиза</a></li>
+                    <li><a href="anti-corruption.html#forms">Формы документов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="services.html" class="nav-link">Услуги</a>
+                <ul class="dropdown-menu">
+                    <li><a href="services.html#prices">Сборник цен</a></li>
+                    <li><a href="services.html#samples">Образцы запросов</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-layout" style="gap:16px">
+        <div class="content" style="gap:16px">
+            <nav class="breadcrumbs">
+                <a href="/">Главная</a> / <span>Панель управления</span>
+            </nav>
+
+            <div style="background:var(--surface);border-radius:var(--radius);padding:16px 20px;border:1px solid var(--border);display:flex;align-items:center;justify-content:space-between">
+                <div>
+                    <h1 style="font-size:1.05rem;font-weight:700">👋 Добро пожаловать, администратор!</h1>
+                    <p style="font-size:.85rem;color:var(--text-muted);margin-top:2px">Управление контентом ФГБУ "УГМС по ДНР"</p>
+                </div>
+                <a href="/" class="pagination-btn" style="padding:6px 14px;text-decoration:none">На сайт →</a>
+            </div>
+
+            <div style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
+                <section class="page-card" id="crud-section" style="padding:16px">
+                    <h2 class="page-title page-title--sm" style="font-size:.95rem;display:flex;align-items:center;gap:6px;margin-bottom:10px">
+                        <span id="crudTitle">📰 Добавить новость</span>
+                    </h2>
+                    <form id="crudForm" style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+                        <input type="hidden" id="editId" value="">
+                        <div class="form-group" style="grid-column:1/-1">
+                            <input type="text" id="newsTitle" class="form-input" placeholder="Заголовок" required style="font-size:.85rem;padding:8px 12px">
+                        </div>
+                        <div class="form-group" style="grid-column:1/-1">
+                            <textarea id="newsText" class="form-input" rows="3" placeholder="Текст новости..." style="resize:vertical;font-family:inherit;font-size:.85rem;padding:8px 12px"></textarea>
+                        </div>
+                        <div class="form-group">
+                            <input type="text" id="newsDate" class="form-input" placeholder="Дата" required style="font-size:.85rem;padding:8px 12px">
+                        </div>
+                        <div class="form-group">
+                            <input type="url" id="newsImg" class="form-input" placeholder="URL изображения" style="font-size:.85rem;padding:8px 12px">
+                        </div>
+                        <div style="grid-column:1/-1;display:flex;gap:8px">
+                            <button type="submit" class="form-btn" id="crudSubmit" style="padding:8px;font-size:.82rem;flex:1">➕ Добавить</button>
+                            <button type="button" class="form-btn" id="crudCancel" style="padding:8px;font-size:.82rem;flex:0;background:var(--surface);color:var(--text);border:1px solid var(--border);display:none">Отмена</button>
+                        </div>
+                    </form>
+                </section>
+
+                <section class="page-card" style="padding:16px">
+                    <h2 class="page-title page-title--sm" style="font-size:.95rem;display:flex;align-items:center;gap:6px;margin-bottom:10px">📋 Все новости</h2>
+                    <div style="max-height:240px;overflow-y:auto">
+                        <table class="weather-table" id="crudTable" style="font-size:.82rem">
+                            <thead>
+                                <tr><th>ID</th><th>Заголовок</th><th>Дата</th><th></th></tr>
+                            </thead>
+                            <tbody id="crudBody"></tbody>
+                        </table>
+                    </div>
+                    <p style="text-align:center;font-size:.82rem;color:var(--text-muted);margin-top:8px" id="crudEmpty">Новостей пока нет</p>
+                </section>
+            </div>
+
+            <section class="page-card" id="forecast-section" style="padding:16px">
+                <h2 class="page-title page-title--sm" style="font-size:.95rem;display:flex;align-items:center;gap:6px;margin-bottom:10px">🌤 Редактировать прогноз</h2>
+                <div style="display:flex;gap:6px;margin-bottom:10px">
+                    <button class="pagination-btn forecast-tab-btn active" data-city="donetsk" style="padding:4px 12px;font-size:.82rem">📍 Донецк</button>
+                    <button class="pagination-btn forecast-tab-btn" data-city="region" style="padding:4px 12px;font-size:.82rem">📍 ДНР</button>
+                </div>
+                <div id="forecastEditor"></div>
+            </section>
+
+            <section class="page-card" id="alerts-crud" style="padding:16px">
+                <h2 class="page-title page-title--sm" style="font-size:.95rem;display:flex;align-items:center;gap:6px;margin-bottom:10px">⚠️ Предупреждения</h2>
+                <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+                    <form id="alertForm" style="display:grid;gap:8px">
+                        <input type="hidden" id="alertId" value="">
+                        <input type="text" id="alertTitle" class="form-input" placeholder="Заголовок" required style="font-size:.85rem;padding:8px 12px">
+                        <textarea id="alertText" class="form-input" rows="2" placeholder="Текст..." style="resize:vertical;font-family:inherit;font-size:.85rem;padding:8px 12px"></textarea>
+                        <div style="display:grid;grid-template-columns:1fr 1fr;gap:8px">
+                            <input type="text" id="alertDate" class="form-input" placeholder="Дата" required style="font-size:.85rem;padding:8px 12px">
+                            <select id="alertSeverity" class="form-input" style="font-family:inherit;font-size:.85rem;padding:8px 12px">
+                                <option value="info">🟢 Инфо</option>
+                                <option value="warning">🟡 НГЯ</option>
+                                <option value="danger">🔴 ОЯ</option>
+                            </select>
+                        </div>
+                        <div style="display:flex;gap:8px">
+                            <button type="submit" class="form-btn" id="alertSubmit" style="padding:8px;font-size:.82rem;flex:1">➕ Добавить</button>
+                            <button type="button" class="form-btn" id="alertCancel" style="padding:8px;font-size:.82rem;flex:0;background:var(--surface);color:var(--text);border:1px solid var(--border);display:none">Отмена</button>
+                        </div>
+                    </form>
+                    <div style="max-height:200px;overflow-y:auto">
+                        <table class="weather-table" style="font-size:.82rem">
+                            <thead><tr><th>Уровень</th><th>Заголовок</th><th></th></tr></thead>
+                            <tbody id="alertBody"></tbody>
+                        </table>
+                        <p style="text-align:center;font-size:.82rem;color:var(--text-muted);margin-top:8px" id="alertEmpty">Предупреждений нет</p>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <aside class="sidebar" style="gap:12px">
+            <div class="sidebar-card" style="padding:14px">
+                <h3 class="sidebar-title" style="font-size:.85rem;margin-bottom:8px">👤 Профиль</h3>
+                <div class="dashboard-user" style="gap:10px">
+                    <div class="dashboard-user-avatar" style="width:36px;height:36px;font-size:1rem">A</div>
+                    <div>
+                        <strong style="font-size:.85rem">Администратор</strong>
+                        <span style="display:block;font-size:.75rem;color:var(--text-muted)">admin@donetskmeteo.ru</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="sidebar-card" style="padding:14px">
+                <h3 class="sidebar-title" style="font-size:.85rem;margin-bottom:8px">📊 Статистика</h3>
+                <ul class="sidebar-links" style="gap:4px">
+                    <li style="display:flex;justify-content:space-between;font-size:.8rem"><span>Новостей</span><span style="font-weight:600" id="statNews">0</span></li>
+                    <li style="display:flex;justify-content:space-between;font-size:.8rem"><span>Предупреждений</span><span style="font-weight:600" id="statAlerts">0</span></li>
+                    <li style="display:flex;justify-content:space-between;font-size:.8rem"><span>Метеостанций</span><span style="font-weight:600">4</span></li>
+                </ul>
+            </div>
+
+            <div class="sidebar-card" style="padding:14px">
+                <h3 class="sidebar-title" style="font-size:.85rem;margin-bottom:8px">⚡ Быстрые действия</h3>
+                <ul class="sidebar-links" style="gap:3px">
+                    <li><a href="weather.html" style="font-size:.8rem">Редактировать прогноз</a></li>
+                    <li><a href="news.html" style="font-size:.8rem">Управление новостями</a></li>
+                    <li><a href="alerts.html" style="font-size:.8rem">Управление предупреждениями</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ФГБУ "УГМС по ДНР"</h4>
+                <p>Федеральное государственное бюджетное учреждение «Управление по гидрометеорологии и мониторингу окружающей среды по Донецкой Народной Республике».</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>✉ <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></p>
+                <p>📞 <a href="tel:+79494858924">+7 (949) 485-89-24</a></p>
+                <p>📍 283086, ДНР, г. Донецк, ул. Первомайская, 28а</p>
+                <p><a href="contacts.html" class="footer-map-link">Показать на карте</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">Об учреждении</a></li>
+                    <li><a href="weather.html">Погода</a></li>
+                    <li><a href="hydrology.html">Гидрология</a></li>
+                    <li><a href="monitoring.html">Мониторинг</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ФГБУ "УГМС по ДНР" — 2025–2026</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+    <script>
+        function getNews() {
+            return JSON.parse(localStorage.getItem('dashboardNews') || '[]');
+        }
+        function saveNews(items) {
+            localStorage.setItem('dashboardNews', JSON.stringify(items));
+        }
+        function renderCrud() {
+            var items = getNews();
+            var tbody = document.getElementById('crudBody');
+            var empty = document.getElementById('crudEmpty');
+            if (items.length === 0) {
+                tbody.innerHTML = '';
+                empty.style.display = 'block';
+                return;
+            }
+            empty.style.display = 'none';
+            tbody.innerHTML = items.map(function(item) {
+                var img = item.img ? '<img src="' + item.img + '" style="width:40px;height:25px;border-radius:4px;object-fit:cover;vertical-align:middle;margin-right:8px">' : '';
+                var preview = item.text ? item.text.slice(0, 60) + (item.text.length > 60 ? '…' : '') : '';
+                return '<tr><td style="font-weight:600;color:var(--text-muted)">' + item.id + '</td><td>' + img + item.title + '<br><span style="font-size:.78rem;color:var(--text-muted)">' + preview + '</span></td><td>' + item.date + '</td><td style="white-space:nowrap">' +
+                    '<button class="pagination-btn" onclick="editCrud(' + item.id + ')" style="padding:4px 10px;font-size:.8rem" title="Редактировать">✏️</button> ' +
+                    '<button class="pagination-btn" onclick="deleteCrud(' + item.id + ')" style="padding:4px 10px;font-size:.8rem" title="Удалить">🗑</button></td></tr>';
+            }).join('');
+        }
+        function addCrud(e) {
+            e.preventDefault();
+            var title = document.getElementById('newsTitle').value.trim();
+            var text = document.getElementById('newsText').value.trim();
+            var date = document.getElementById('newsDate').value.trim();
+            var img = document.getElementById('newsImg').value.trim();
+            var editId = document.getElementById('editId').value;
+            var items = getNews();
+            if (editId) {
+                items = items.map(function(item) {
+                    if (item.id == editId) { item.title = title; item.text = text; item.date = date; item.img = img; }
+                    return item;
+                });
+            } else {
+                var maxId = items.reduce(function(m, i) { return Math.max(m, i.id); }, 0);
+                items.push({ id: maxId + 1, title: title, text: text, date: date, img: img });
+            }
+            saveNews(items);
+            renderCrud();
+            document.getElementById('statNews').textContent = getNews().length;
+            document.getElementById('crudForm').reset();
+            document.getElementById('editId').value = '';
+            document.getElementById('crudTitle').textContent = '📰 Добавить новость';
+            document.getElementById('crudSubmit').textContent = '➕ Добавить';
+            document.getElementById('crudCancel').style.display = 'none';
+        }
+        function editCrud(id) {
+            var items = getNews();
+            var item = items.find(function(i) { return i.id === id; });
+            if (!item) return;
+            document.getElementById('editId').value = item.id;
+            document.getElementById('newsTitle').value = item.title;
+            document.getElementById('newsText').value = item.text || '';
+            document.getElementById('newsDate').value = item.date;
+            document.getElementById('newsImg').value = item.img || '';
+            document.getElementById('crudTitle').textContent = '✏️ Редактировать новость';
+            document.getElementById('crudSubmit').textContent = '💾 Сохранить';
+            document.getElementById('crudCancel').style.display = 'block';
+            window.scrollTo({ top: document.getElementById('crud-section').offsetTop - 100, behavior: 'smooth' });
+        }
+        function deleteCrud(id) {
+            if (!confirm('Удалить новость?')) return;
+            var items = getNews().filter(function(i) { return i.id !== id; });
+            saveNews(items);
+            renderCrud(); document.getElementById('statNews').textContent = getNews().length;
+        }
+        function renderForecastEditor(city) {
+            var cityLabel = city === 'donetsk' ? 'Донецк' : 'Донецкая Народная Республика';
+            var data = window.forecastData ? window.forecastData[city] : null;
+            if (!data) {
+                document.getElementById('forecastEditor').innerHTML = '<p class="page-text" style="color:var(--text-muted)">Нет данных</p>';
+                return;
+            }
+            var html = '<div style="display:grid;gap:8px">';
+            data.forEach(function(day, i) {
+                html += '<div style="background:var(--surface-hover);border:1px solid var(--border);border-radius:var(--radius-xs);padding:10px;display:grid;grid-template-columns:1fr 1fr 1fr 1fr;gap:6px">';
+                html += '<div style="grid-column:1/-1;font-weight:600;font-size:.82rem;margin-bottom:2px">' + day.date + '</div>';
+                html += '<div><label style="font-size:.72rem;color:var(--text-muted)">🌙 иконка</label><input class="form-input forecast-inp" data-city="' + city + '" data-idx="' + i + '" data-field="night.icon" value="' + day.night.icon + '" style="padding:4px 8px;font-size:.8rem"></div>';
+                html += '<div><label style="font-size:.72rem;color:var(--text-muted)">🌙 темп.</label><input class="form-input forecast-inp" data-city="' + city + '" data-idx="' + i + '" data-field="night.temp" value="' + day.night.temp + '" style="padding:4px 8px;font-size:.8rem"></div>';
+                html += '<div><label style="font-size:.72rem;color:var(--text-muted)">☀️ иконка</label><input class="form-input forecast-inp" data-city="' + city + '" data-idx="' + i + '" data-field="day.icon" value="' + day.day.icon + '" style="padding:4px 8px;font-size:.8rem"></div>';
+                html += '<div><label style="font-size:.72rem;color:var(--text-muted)">☀️ темп.</label><input class="form-input forecast-inp" data-city="' + city + '" data-idx="' + i + '" data-field="day.temp" value="' + day.day.temp + '" style="padding:4px 8px;font-size:.8rem"></div>';
+                html += '<div style="grid-column:1/-1"><label style="font-size:.72rem;color:var(--text-muted)">💨 Ветер</label><input class="form-input forecast-inp" data-city="' + city + '" data-idx="' + i + '" data-field="wind" value="' + day.wind + '" style="padding:4px 8px;font-size:.8rem;width:100%"></div>';
+                html += '</div>';
+            });
+            html += '</div>';
+            html += '<p style="text-align:right;margin-top:8px"><button class="form-btn" onclick="saveForecast(\'' + city + '\')" style="padding:6px 16px;font-size:.82rem">💾 Сохранить прогноз</button></p>';
+            document.getElementById('forecastEditor').innerHTML = html;
+        }
+        function saveForecast(city) {
+            var inputs = document.querySelectorAll('.forecast-inp[data-city="' + city + '"]');
+            var data = window.forecastData ? window.forecastData[city] : null;
+            if (!data) return;
+            inputs.forEach(function(inp) {
+                var idx = parseInt(inp.dataset.idx);
+                var field = inp.dataset.field;
+                if (field === 'night.icon') data[idx].night.icon = inp.value;
+                else if (field === 'night.temp') data[idx].night.temp = inp.value;
+                else if (field === 'day.icon') data[idx].day.icon = inp.value;
+                else if (field === 'day.temp') data[idx].day.temp = inp.value;
+                else if (field === 'wind') data[idx].wind = inp.value;
+            });
+            localStorage.setItem('forecastData', JSON.stringify(window.forecastData));
+            alert('Прогноз сохранён!');
+        }
+
+        function getAlerts() { return JSON.parse(localStorage.getItem('dashboardAlerts') || '[]'); }
+        function saveAlerts(items) { localStorage.setItem('dashboardAlerts', JSON.stringify(items)); }
+        function renderAlerts() {
+            var items = getAlerts();
+            var tbody = document.getElementById('alertBody');
+            var empty = document.getElementById('alertEmpty');
+            if (items.length === 0) { tbody.innerHTML = ''; empty.style.display = 'block'; return; }
+            empty.style.display = 'none';
+            var colors = { info: '#22c55e', warning: '#eab308', danger: '#ef4444' };
+            var labels = { info: '🟢 Инфо', warning: '🟡 НГЯ', danger: '🔴 ОЯ' };
+            tbody.innerHTML = items.map(function(item) {
+                return '<tr><td><span style="display:inline-block;width:10px;height:10px;border-radius:50%;background:' + (colors[item.severity] || '#666') + ';margin-right:6px"></span>' + (labels[item.severity] || item.severity) + '</td><td>' + item.title + '</td><td>' + item.date + '</td><td style="white-space:nowrap">' +
+                    '<button class="pagination-btn" onclick="editAlert(' + item.id + ')" style="padding:4px 10px;font-size:.8rem">✏️</button> ' +
+                    '<button class="pagination-btn" onclick="deleteAlert(' + item.id + ')" style="padding:4px 10px;font-size:.8rem">🗑</button></td></tr>';
+            }).join('');
+        }
+        function addAlert(e) {
+            e.preventDefault();
+            var title = document.getElementById('alertTitle').value.trim();
+            var text = document.getElementById('alertText').value.trim();
+            var date = document.getElementById('alertDate').value.trim();
+            var severity = document.getElementById('alertSeverity').value;
+            var editId = document.getElementById('alertId').value;
+            var items = getAlerts();
+            if (editId) {
+                items = items.map(function(item) {
+                    if (item.id == editId) { item.title = title; item.text = text; item.date = date; item.severity = severity; }
+                    return item;
+                });
+            } else {
+                var maxId = items.reduce(function(m, i) { return Math.max(m, i.id); }, 0);
+                items.push({ id: maxId + 1, title: title, text: text, date: date, severity: severity });
+            }
+            saveAlerts(items); renderAlerts(); document.getElementById('statAlerts').textContent = getAlerts().length;
+            document.getElementById('alertForm').reset();
+            document.getElementById('alertId').value = '';
+            document.getElementById('alertSubmit').textContent = '➕ Добавить';
+            document.getElementById('alertCancel').style.display = 'none';
+        }
+        function editAlert(id) {
+            var items = getAlerts();
+            var item = items.find(function(i) { return i.id === id; });
+            if (!item) return;
+            document.getElementById('alertId').value = item.id;
+            document.getElementById('alertTitle').value = item.title;
+            document.getElementById('alertText').value = item.text || '';
+            document.getElementById('alertDate').value = item.date;
+            document.getElementById('alertSeverity').value = item.severity;
+            document.getElementById('alertSubmit').textContent = '💾 Сохранить';
+            document.getElementById('alertCancel').style.display = 'block';
+            window.scrollTo({ top: document.getElementById('alerts-crud').offsetTop - 100, behavior: 'smooth' });
+        }
+        function deleteAlert(id) {
+            if (!confirm('Удалить предупреждение?')) return;
+            saveAlerts(getAlerts().filter(function(i) { return i.id !== id; }));
+            renderAlerts(); document.getElementById('statAlerts').textContent = getAlerts().length;
+        }
+        function cancelAlert() {
+            document.getElementById('alertForm').reset();
+            document.getElementById('alertId').value = '';
+            document.getElementById('alertSubmit').textContent = '➕ Добавить';
+            document.getElementById('alertCancel').style.display = 'none';
+        }
+        function cancelCrud() {
+            document.getElementById('crudForm').reset();
+            document.getElementById('editId').value = '';
+            document.getElementById('crudTitle').textContent = '📰 Добавить новость';
+            document.getElementById('crudSubmit').textContent = '➕ Добавить';
+            document.getElementById('crudCancel').style.display = 'none';
+        }
+        document.addEventListener('DOMContentLoaded', function() {
+            renderCrud();
+            renderForecastEditor('donetsk');
+            renderAlerts();
+            document.getElementById('statNews').textContent = getNews().length;
+            document.getElementById('statAlerts').textContent = getAlerts().length;
+            document.getElementById('crudForm').addEventListener('submit', addCrud);
+            document.getElementById('crudCancel').addEventListener('click', cancelCrud);
+            document.getElementById('alertForm').addEventListener('submit', addAlert);
+            document.getElementById('alertCancel').addEventListener('click', cancelAlert);
+            document.querySelectorAll('.forecast-tab-btn').forEach(function(btn) {
+                btn.addEventListener('click', function() {
+                    document.querySelectorAll('.forecast-tab-btn').forEach(function(b) { b.classList.remove('active'); });
+                    btn.classList.add('active');
+                    renderForecastEditor(btn.dataset.city);
+                });
+            });
+        });
+    </script>
+</body>
+</html>
