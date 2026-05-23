@@ -47,7 +47,7 @@ body {
   font-family: var(--font);
   background: var(--bg);
   color: var(--text);
-  line-height: 1.6;
+  line-height: 1.4;
   min-height: 100vh;
   display: flex;
   flex-direction: column;
@@ -273,11 +273,19 @@ body {
 
 /* Hero */
 .hero {
-  background: linear-gradient(135deg, var(--primary), #7c3aed);
   color: #fff;
   border-radius: var(--radius);
   padding: 32px;
   box-shadow: var(--shadow-lg);
+  position: relative;
+  overflow: hidden;
+  background-size: cover;
+  background-position: center;
+}
+
+.hero > * {
+  position: relative;
+  z-index: 1;
 }
 
 .hero-title {
@@ -670,7 +678,7 @@ body {
 .footer-col p {
   font-size: .82rem;
   color: var(--text-secondary);
-  line-height: 1.6;
+  line-height: 2.0;
 }
 
 .footer-col:first-child {
