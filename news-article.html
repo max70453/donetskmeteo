@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Статья — ФГБУ "УГМС по ДНР"</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="top-bar">
+        <div class="top-bar-inner">
+            <a href="mailto:donetskmeteo@dnr.mecom.ru" class="top-link">✉ donetskmeteo@dnr.mecom.ru</a>
+            <a href="tel:+79494858924" class="top-link">📞 +7 (949) 485-89-24</a>
+            <a href="login.html" class="top-link top-link--right">🔐 Вход</a>
+        </div>
+    </div>
+
+    <header class="header">
+        <div class="header-inner">
+            <a href="/" class="logo-area" style="text-decoration:none;color:inherit">
+                <div class="logo-icon">🌤</div>
+                <div class="logo-text">
+                    <span class="logo-title">ФГБУ "УГМС по ДНР"</span>
+                    <span class="logo-sub">Управление по гидрометеорологии и мониторингу окружающей среды</span>
+                </div>
+            </a>
+            <button class="toggle-theme" id="themeToggle" aria-label="Переключить тему">🌙</button>
+        </div>
+    </header>
+
+    <nav class="nav" id="mainNav">
+        <button class="nav-toggle" id="navToggle" aria-label="Меню">☰</button>
+        <ul class="nav-list">
+            <li class="nav-item dropdown">
+                <a href="about.html" class="nav-link">Об учреждении</a>
+                <ul class="dropdown-menu">
+                    <li><a href="about.html#info">Общая информация</a></li>
+                    <li><a href="about.html#structure">Структура учреждения</a></li>
+                    <li><a href="about.html#history">История учреждения</a></li>
+                    <li><a href="about.html#hydro-dept">Отдел гидрометеообеспечения</a></li>
+                    <li><a href="about.html#hydrology-dept">Отдел гидрологии</a></li>
+                    <li><a href="about.html#environment">ЦМЗОС</a></li>
+                    <li><a href="about.html#mariupol">Мариупольская ГМО</a></li>
+                    <li><a href="about.html#appeals">Работа с обращениями граждан</a></li>
+                    <li><a href="about.html#sout">Специальная оценка условий труда</a></li>
+                    <li><a href="about.html#vacancies">Вакансии</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="alerts.html" class="nav-link">Предупреждения</a>
+                <ul class="dropdown-menu">
+                    <li><a href="alerts.html#storm">Штормовые предупреждения об ОЯ</a></li>
+                    <li><a href="alerts.html#nmu">Информация о НМУ</a></li>
+                    <li><a href="alerts.html#criteria">Критерии ОЯ и НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="weather.html" class="nav-link">Погода</a>
+                <ul class="dropdown-menu">
+                    <li><a href="weather.html#actual">Фактическая погода</a></li>
+                    <li><a href="weather.html#forecast">Прогноз погоды</a></li>
+                    <li><a href="weather.html#review">Обзоры погоды</a></li>
+                    <li><a href="weather.html#norms">Климатические нормы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="hydrology.html" class="nav-link">Гидрология</a>
+                <ul class="dropdown-menu">
+                    <li><a href="hydrology.html#levels">Уровни воды</a></li>
+                    <li><a href="hydrology.html#flood">Весеннее половодье</a></li>
+                    <li><a href="hydrology.html#criteria">Критерии НГЯ</a></li>
+                </ul>
+            </li>
+            <li class="nav-item dropdown">
+                <a href="monitoring.html" class="nav-link">Мониторинг</a>
+                <ul class="dropdown-menu">
+                    <li><a href="monitoring.html#air">Атмосферный воздух</a></li>
+                    <li><a href="monitoring.html#water">Водные объекты</a></li>
+                    <li><a href="monitoring.html#soil">Почвы</a></li>
+                </ul>
+            </li>
+            <li class="nav-item"><a href="weather-map.html" class="nav-link">Карта погоды</a></li>
+            <li class="nav-item"><a href="news.html" class="nav-link">Новости</a></li>
+            <li class="nav-item"><a href="services.html" class="nav-link">Услуги</a></li>
+            <li class="nav-item"><a href="contacts.html" class="nav-link">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <main class="main-layout">
+        <div class="content">
+            <div class="breadcrumbs">
+                <a href="index.html">Главная</a> / <a href="news.html">Новости</a> / <span id="breadcrumbTitle">Статья</span>
+            </div>
+
+            <section class="hero" style="background:linear-gradient(135deg,rgba(30,64,175,.85),rgba(37,99,235,.85),rgba(124,58,237,.85)),url('https://images.unsplash.com/photo-1504711434969-e33886168d6c?w=1200&h=400&fit=crop')center/cover;padding:40px 36px;text-align:center">
+                <h1 class="hero-title">Новости ФГБУ "УГМС по ДНР"</h1>
+            </section>
+
+            <section class="page-card" style="margin-top:20px">
+                <div id="articleContent">
+                    <p style="text-align:center;color:var(--text-muted);padding:40px 0">Загрузка...</p>
+                </div>
+            </section>
+        </div>
+
+        <aside class="sidebar">
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">📰 Новости</h3>
+                <ul style="list-style:none;display:flex;flex-direction:column;gap:8px">
+                    <li><a href="news.html" style="font-size:.88rem">Все новости</a></li>
+                </ul>
+            </div>
+            <div class="sidebar-card">
+                <h3 class="sidebar-title">🔗 Разделы</h3>
+                <ul style="list-style:none;display:flex;flex-direction:column;gap:8px">
+                    <li><a href="about.html" style="font-size:.88rem">Об учреждении</a></li>
+                    <li><a href="weather.html" style="font-size:.88rem">Погода</a></li>
+                    <li><a href="hydrology.html" style="font-size:.88rem">Гидрология</a></li>
+                    <li><a href="monitoring.html" style="font-size:.88rem">Мониторинг</a></li>
+                    <li><a href="services.html" style="font-size:.88rem">Услуги</a></li>
+                    <li><a href="contacts.html" style="font-size:.88rem">Контакты</a></li>
+                </ul>
+            </div>
+        </aside>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-inner">
+            <div class="footer-col">
+                <h4>ФГБУ "УГМС по ДНР"</h4>
+                <p>Федеральное государственное бюджетное учреждение «Управление по гидрометеорологии и мониторингу окружающей среды по Донецкой Народной Республике».</p>
+            </div>
+            <div class="footer-col">
+                <h4>Контакты</h4>
+                <p>✉ <a href="mailto:donetskmeteo@dnr.mecom.ru">donetskmeteo@dnr.mecom.ru</a></p>
+                <p>📞 <a href="tel:+79494858924">+7 (949) 485-89-24</a></p>
+                <p>📍 283086, ДНР, г. Донецк, ул. Первомайская, 28а</p>
+                <p><a href="contacts.html" class="footer-map-link">Показать на карте</a></p>
+            </div>
+            <div class="footer-col">
+                <h4>Разделы</h4>
+                <ul class="footer-links">
+                    <li><a href="about.html">Об учреждении</a></li>
+                    <li><a href="weather.html">Погода</a></li>
+                    <li><a href="hydrology.html">Гидрология</a></li>
+                    <li><a href="monitoring.html">Мониторинг</a></li>
+                    <li><a href="services.html">Услуги</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© ФГБУ "УГМС по ДНР" — 2025–2026</p>
+        </div>
+    </footer>
+
+    <script src="js/app.js"></script>
+</body>
+</html>

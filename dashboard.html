@@ -193,6 +193,13 @@
                     </div>
                 </div>
             </section>
+
+            <section class="page-card" style="padding:16px">
+                <h2 class="page-title page-title--sm" style="font-size:.95rem;display:flex;align-items:center;gap:6px;margin-bottom:10px">📩 Обращения граждан</h2>
+                <div id="feedbackList">
+                    <p style="color:var(--text-muted);font-size:.88rem">Загрузка...</p>
+                </div>
+            </section>
         </div>
 
         <aside class="sidebar" style="gap:12px">
@@ -212,6 +219,7 @@
                 <ul class="sidebar-links" style="gap:4px">
                     <li style="display:flex;justify-content:space-between;font-size:.8rem"><span>Новостей</span><span style="font-weight:600" id="statNews">0</span></li>
                     <li style="display:flex;justify-content:space-between;font-size:.8rem"><span>Предупреждений</span><span style="font-weight:600" id="statAlerts">0</span></li>
+                    <li style="display:flex;justify-content:space-between;font-size:.8rem"><span>Обращений</span><span style="font-weight:600" id="statFeedback">0</span></li>
                     <li style="display:flex;justify-content:space-between;font-size:.8rem"><span>Метеостанций</span><span style="font-weight:600">4</span></li>
                 </ul>
             </div>
@@ -439,10 +447,13 @@
         }
         document.addEventListener('DOMContentLoaded', function() {
             renderCrud();
+            renderFeedbackAdmin();
             renderForecastEditor('donetsk');
             renderAlerts();
             document.getElementById('statNews').textContent = getNews().length;
             document.getElementById('statAlerts').textContent = getAlerts().length;
+            var fb = JSON.parse(localStorage.getItem('feedbackSubmissions') || '[]');
+            document.getElementById('statFeedback').textContent = fb.length;
             document.getElementById('crudForm').addEventListener('submit', addCrud);
             document.getElementById('crudCancel').addEventListener('click', cancelCrud);
             document.getElementById('alertForm').addEventListener('submit', addAlert);

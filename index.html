@@ -136,6 +136,43 @@
                 <p>Федеральная служба по гидрометеорологии и мониторингу окружающей среды в своей деятельности руководствуется Конституцией Российской Федерации, федеральными конституционными законами, федеральными законами, указами и распоряжениями Президента Российской Федерации, постановлениями и распоряжениями Правительства Российской Федерации, нормативными правовыми актами Министерства природных ресурсов и экологии Российской Федерации, а также другими нормативными и правовыми актами.</p>
             </section>
 
+            <section class="feedback-section">
+                <h2>📩 Обратная связь</h2>
+                <p style="font-size:.88rem;color:var(--text-muted);margin-bottom:16px">Если у вас есть вопрос или предложение, заполните форму ниже</p>
+                <div id="feedbackMsg" class="feedback-msg">✅ Сообщение успешно отправлено!</div>
+                <form id="feedbackForm">
+                    <div style="display:grid;grid-template-columns:1fr 1fr;gap:12px">
+                        <div class="form-group">
+                            <label>Имя *</label>
+                            <input type="text" id="fbName" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Email *</label>
+                            <input type="email" id="fbEmail" class="form-input" required>
+                        </div>
+                        <div class="form-group">
+                            <label>Телефон</label>
+                            <input type="tel" id="fbPhone" class="form-input">
+                        </div>
+                        <div class="form-group">
+                            <label>Тема</label>
+                            <select id="fbSubject" class="form-input">
+                                <option>Вопрос</option>
+                                <option>Предложение</option>
+                                <option>Жалоба</option>
+                                <option>Благодарность</option>
+                                <option>Другое</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="form-group" style="margin-top:12px">
+                        <label>Сообщение *</label>
+                        <textarea id="fbMessage" class="form-input form-textarea" required></textarea>
+                    </div>
+                    <p style="text-align:right;margin-top:12px"><button type="submit" class="form-btn">Отправить</button></p>
+                </form>
+            </section>
+
             <section class="banners">
                 <a href="hydrology.html#flood-2026" class="banner" style="background:linear-gradient(135deg,#1e40af,#3b82f6);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.85rem;padding:20px 32px;border-radius:var(--radius-sm);min-height:60px;text-decoration:none">Половодье 2026</a>
                 <a href="https://объясняем.рф" target="_blank" rel="noopener" class="banner" style="background:linear-gradient(135deg,#7c3aed,#a78bfa);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.85rem;padding:20px 32px;border-radius:var(--radius-sm);min-height:60px;text-decoration:none">Объясняем.РФ</a>
